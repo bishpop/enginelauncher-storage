@@ -1,7 +1,7 @@
 {
   "launcher": {
-    "version": "1.3.5.0",
-    "notes": "Engine Launcher v1.3.5.0 (WPF): Added HWID + username verified Forgot Password recovery on the Sign In screen (integrated with Admin Portal password resets) and fixed Update/Confirmation modal readability with solid high-contrast surfaces and scrollable release notes."
+    "version": "1.3.5.1",
+    "notes": "Engine Launcher v1.3.5.1 (WPF): Fixed UI freeze & lag by moving Ed25519 verification, session checks, and integrity scans off the UI thread and tuning obfuscation for instant responsiveness; includes HWID-bound Forgot Password & high-contrast opaque modals."
   },
   "beatup": {
     "version": "1.5.2.0",
@@ -12,12 +12,12 @@
     "notes": "Ballroom Converter v1.1.2: Ed25519 asymmetric auth & session verification, polymorphic ARX/CBC compile-time string encryption, zero-IAT PEB/export-hash anti-debug guards, full MSVC CFG/LTCG/RTTI/PDB hardening, and removal of legacy portal/role-code leaks."
   },
   "silencer": {
-    "version": "2.2.2",
-    "notes": "Silencer v2.2.2: Ed25519 asymmetric auth & session verification, ARX/CBC build-time secret protection, maximum ConfuserEx + native SilencerNative.dll CFG/LTCG/PDB hardening, and zero visible backend URLs."
+    "version": "2.2.3",
+    "notes": "Silencer v2.2.3: Tuned obfuscation & async integrity checks for instant UI responsiveness while preserving Ed25519 verification, ARX/CBC secret protection, and hardened SilencerNative.dll."
   },
   "auconverter": {
-    "version": "1.5.3",
-    "notes": "Au Converter v1.5.3: Ed25519 asymmetric auth & session verification, ARX/CBC build-time secret protection, runtime integrity guard, maximum ConfuserEx hardening, and zero visible backend URLs."
+    "version": "1.5.4",
+    "notes": "Au Converter v1.5.4: Tuned obfuscation & async integrity checks for instant UI responsiveness while preserving Ed25519 verification and ARX/CBC secret protection."
   },
   "onetwo": {
     "version": "0.2.4.0",
