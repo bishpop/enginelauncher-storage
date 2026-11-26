@@ -1,7 +1,7 @@
 {
   "launcher": {
-    "version": "1.3.4.0",
-    "notes": "Engine Launcher v1.3.4.0 (WPF): Full security & encryption overhaul — Ed25519 asymmetric verification of auth responses and signed .bue_session v2, dynamic HWID-bound /api/vault-key delivery with RAM scrubbing, ARX/SplitMix64/CBC build-time secret protection, zero visible backend URLs, and maximum ConfuserEx hardening."
+    "version": "1.3.5.0",
+    "notes": "Engine Launcher v1.3.5.0 (WPF): Added HWID + username verified Forgot Password recovery on the Sign In screen (integrated with Admin Portal password resets) and fixed Update/Confirmation modal readability with solid high-contrast surfaces and scrollable release notes."
   },
   "beatup": {
     "version": "1.5.2.0",
