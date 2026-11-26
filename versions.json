@@ -1,7 +1,7 @@
 {
   "launcher": {
-    "version": "1.3.5.1",
-    "notes": "Engine Launcher v1.3.5.1 (WPF): Fixed UI freeze & lag by moving Ed25519 verification, session checks, and integrity scans off the UI thread and tuning obfuscation for instant responsiveness; includes HWID-bound Forgot Password & high-contrast opaque modals."
+    "version": "1.3.6.0",
+    "notes": "Engine Launcher v1.3.6.0 (WPF): Added ACV Unpacker v1.0 (ABS & AuWorld ACV archive explorer/unpacker, strictly whitelisted per account) with custom AV icon and dual-signature Ed25519 verification."
   },
   "beatup": {
     "version": "1.5.2.0",
@@ -40,5 +40,13 @@
     "exe": "ShootingStarStudio.exe",
     "ready": true,
     "notes": "Shooting Star Studio v0.6.2.0: Upgraded to Ed25519 asymmetric auth & signed .bue_session v2 verification, removed all backend labels/offline-key paths, trimmed embedded library paths (/d1trimfile), and verified 0-leak raw binary + CFG/ASLR/DEP security audit."
+  },
+  "acv": {
+    "version": "1.0",
+    "title": "ACV Unpacker",
+    "enc": "AcvUnpacker.enc",
+    "exe": "AcvUnpacker.exe",
+    "ready": true,
+    "notes": "ACV Unpacker v1.0: Audition ACV archive explorer, DDS preview, and unpacker (currently supports ABS and AuWorld archives). Strictly whitelisted per account."
   }
 }
