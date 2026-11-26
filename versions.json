@@ -1,52 +1,52 @@
 {
   "launcher": {
-    "version": "1.3.6.0",
-    "notes": "Engine Launcher v1.3.6.0 (WPF): Added ACV Unpacker v1.0 (ABS & AuWorld ACV archive explorer/unpacker, strictly whitelisted per account) with custom AV icon and dual-signature Ed25519 verification."
+    "version": "1.3.6.1",
+    "notes": "Engine Launcher v1.3.6.1 (WPF): Upgraded local .bue_session storage to Windows DPAPI (CryptProtectData/CryptUnprotectData) with full C++/C# SSO interoperability, enforced strong password policy (min. 8 chars + 1 special char) on registration & password reset, and unified anti-enumeration login errors."
   },
   "beatup": {
-    "version": "1.5.2.0",
-    "notes": "BeatUp Engine v1.5.2.0: Ed25519 asymmetric auth & session verification, polymorphic ARX/CBC compile-time string encryption with RAM scrubbing, zero-IAT PEB/export-hash anti-debug & code-integrity guards, full MSVC CFG/LTCG/RTTI/PDB hardening, and removal of all backend URL/offline-key leaks."
+    "version": "1.5.3.0",
+    "notes": "BeatUp Engine v1.5.3.0: Enforced strict HTTPS-only WinINet transport (removed http:// path, disabled auto-redirects), added Windows DPAPI (CryptProtectData/CryptUnprotectData) encryption for .bue_session on top of Ed25519 signatures, enforced strong password policy (min. 8 chars + 1 special char), and unified anti-enumeration login errors."
   },
   "ballroom": {
-    "version": "1.1.2",
-    "notes": "Ballroom Converter v1.1.2: Ed25519 asymmetric auth & session verification, polymorphic ARX/CBC compile-time string encryption, zero-IAT PEB/export-hash anti-debug guards, full MSVC CFG/LTCG/RTTI/PDB hardening, and removal of legacy portal/role-code leaks."
+    "version": "1.1.3",
+    "notes": "Ballroom Converter v1.1.3: Enforced strict HTTPS-only WinINet transport, added Windows DPAPI (CryptProtectData/CryptUnprotectData) encryption for .bue_session, enforced strong password policy (min. 8 chars + 1 special char), and unified anti-enumeration login errors."
   },
   "silencer": {
-    "version": "2.2.3",
-    "notes": "Silencer v2.2.3: Tuned obfuscation & async integrity checks for instant UI responsiveness while preserving Ed25519 verification, ARX/CBC secret protection, and hardened SilencerNative.dll."
+    "version": "2.2.4",
+    "notes": "Silencer v2.2.4: Added Windows DPAPI (CryptProtectData/CryptUnprotectData) .bue_session encryption for seamless Suite SSO and enforced strong password policy (min. 8 chars + 1 special char)."
   },
   "auconverter": {
-    "version": "1.5.4",
-    "notes": "Au Converter v1.5.4: Tuned obfuscation & async integrity checks for instant UI responsiveness while preserving Ed25519 verification and ARX/CBC secret protection."
+    "version": "1.5.5",
+    "notes": "Au Converter v1.5.5: Added Windows DPAPI (CryptProtectData/CryptUnprotectData) .bue_session encryption for seamless Suite SSO."
   },
   "onetwo": {
-    "version": "0.2.4.0",
-    "notes": "One Two Party Engine v0.2.4.0: Ed25519 asymmetric auth & session verification, polymorphic ARX/CBC string encryption, zero-IAT PEB/export-hash anti-debug guards, full MSVC CFG/LTCG/RTTI/PDB hardening, and removal of config authServerUrl/offline-key leaks."
+    "version": "0.2.5.0",
+    "notes": "One Two Party Engine v0.2.5.0: Enforced strict HTTPS-only WinINet transport, added Windows DPAPI (CryptProtectData/CryptUnprotectData) encryption for .bue_session, enforced strong password policy (min. 8 chars + 1 special char), and unified anti-enumeration login errors."
   },
   "aupiano": {
-    "version": "1.0.2",
-    "notes": "AuPiano Engine v1.0.2: Ed25519 asymmetric auth & session verification, polymorphic ARX/CBC string encryption, zero-IAT PEB/export-hash anti-debug guards, full MSVC CFG/LTCG/RTTI/PDB hardening, and removal of offline-key leaks."
+    "version": "1.0.3",
+    "notes": "AuPiano Engine v1.0.3: Enforced strict HTTPS-only WinINet transport, added Windows DPAPI (CryptProtectData/CryptUnprotectData) encryption for .bue_session, enforced strong password policy (min. 8 chars + 1 special char), and unified anti-enumeration login errors."
   },
   "guitar": {
-    "version": "0.1.2.0",
+    "version": "0.1.3.0",
     "enc": "GuitarEngine.enc",
     "exe": "GuitarEngine.exe",
-    "notes": "Guitar Engine v0.1.2.0: Ed25519 asymmetric auth & session verification, polymorphic ARX/CBC string encryption, zero-IAT PEB/export-hash anti-debug guards, full MSVC CFG/LTCG/RTTI/PDB hardening, and zero visible backend URLs."
+    "notes": "Guitar Engine v0.1.3.0: Enforced strict HTTPS-only WinINet transport, added Windows DPAPI (CryptProtectData/CryptUnprotectData) encryption for .bue_session, enforced strong password policy (min. 8 chars + 1 special char), and unified anti-enumeration login errors."
   },
   "shooting": {
-    "version": "0.6.2.0",
+    "version": "0.6.3.0",
     "title": "Shooting Star Studio",
     "enc": "shootingstarstudio.enc",
     "exe": "ShootingStarStudio.exe",
     "ready": true,
-    "notes": "Shooting Star Studio v0.6.2.0: Upgraded to Ed25519 asymmetric auth & signed .bue_session v2 verification, removed all backend labels/offline-key paths, trimmed embedded library paths (/d1trimfile), and verified 0-leak raw binary + CFG/ASLR/DEP security audit."
+    "notes": "Shooting Star Studio v0.6.3.0: Enforced strict HTTPS-only WinINet transport, added Windows DPAPI (CryptProtectData/CryptUnprotectData) encryption for .bue_session, enforced strong password policy (min. 8 chars + 1 special char), and unified anti-enumeration login errors."
   },
   "acv": {
-    "version": "1.0",
+    "version": "1.0.1",
     "title": "ACV Unpacker",
     "enc": "AcvUnpacker.enc",
     "exe": "AcvUnpacker.exe",
     "ready": true,
-    "notes": "ACV Unpacker v1.0: Audition ACV archive explorer, DDS preview, and unpacker (currently supports ABS and AuWorld archives). Strictly whitelisted per account."
+    "notes": "ACV Unpacker v1.0.1: Added Windows DPAPI (CryptProtectData/CryptUnprotectData) .bue_session encryption and strong password policy (min. 8 chars + 1 special char). Supports ABS and AuWorld archives; strictly whitelisted per account."
   }
 }
