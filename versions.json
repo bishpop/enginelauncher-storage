@@ -1,44 +1,44 @@
 {
   "launcher": {
-    "version": "1.3.3.0",
-    "notes": "Engine Launcher v1.3.3 (WPF): Overhauled registration & access-request workflow (instant empty account, per-tool access request via Discord Webhook approval, live auto-refresh 'Approved to ...' modal), global Single Sign-Out across all suite apps, hidden HWID UI, and hardened obfuscation."
+    "version": "1.3.4.0",
+    "notes": "Engine Launcher v1.3.4.0 (WPF): Full security & encryption overhaul — Ed25519 asymmetric verification of auth responses and signed .bue_session v2, dynamic HWID-bound /api/vault-key delivery with RAM scrubbing, ARX/SplitMix64/CBC build-time secret protection, zero visible backend URLs, and maximum ConfuserEx hardening."
   },
   "beatup": {
-    "version": "1.5.1.0",
-    "notes": "BeatUp Engine v1.5.1: Unified suite SSO & live global Sign-Out watcher, strict per-tool whitelist verification, hidden HWID UI, and enhanced compile-time obfuscation with opaque control-flow protection."
+    "version": "1.5.2.0",
+    "notes": "BeatUp Engine v1.5.2.0: Ed25519 asymmetric auth & session verification, polymorphic ARX/CBC compile-time string encryption with RAM scrubbing, zero-IAT PEB/export-hash anti-debug & code-integrity guards, full MSVC CFG/LTCG/RTTI/PDB hardening, and removal of all backend URL/offline-key leaks."
   },
   "ballroom": {
-    "version": "1.1.1",
-    "notes": "Ballroom Converter v1.1.1: Unified suite SSO & live global Sign-Out watcher, strict per-tool whitelist verification, hidden HWID UI, and enhanced compile-time obfuscation."
+    "version": "1.1.2",
+    "notes": "Ballroom Converter v1.1.2: Ed25519 asymmetric auth & session verification, polymorphic ARX/CBC compile-time string encryption, zero-IAT PEB/export-hash anti-debug guards, full MSVC CFG/LTCG/RTTI/PDB hardening, and removal of legacy portal/role-code leaks."
   },
   "silencer": {
-    "version": "2.2.1",
-    "notes": "Silencer v2.2.1: Unified suite SSO & live global Sign-Out watcher, strict per-tool whitelist verification, hidden HWID UI, and enhanced obfuscation."
+    "version": "2.2.2",
+    "notes": "Silencer v2.2.2: Ed25519 asymmetric auth & session verification, ARX/CBC build-time secret protection, maximum ConfuserEx + native SilencerNative.dll CFG/LTCG/PDB hardening, and zero visible backend URLs."
   },
   "auconverter": {
-    "version": "1.5.2",
-    "notes": "Au Converter v1.5.2: Unified suite SSO & live global Sign-Out watcher, strict per-tool whitelist verification, hidden HWID UI, and enhanced obfuscation."
+    "version": "1.5.3",
+    "notes": "Au Converter v1.5.3: Ed25519 asymmetric auth & session verification, ARX/CBC build-time secret protection, runtime integrity guard, maximum ConfuserEx hardening, and zero visible backend URLs."
   },
   "onetwo": {
-    "version": "0.2.3.0",
-    "notes": "One Two Party Engine v0.2.3: Unified suite SSO & live global Sign-Out watcher, strict per-tool whitelist verification, hidden HWID UI, and enhanced compile-time obfuscation."
+    "version": "0.2.4.0",
+    "notes": "One Two Party Engine v0.2.4.0: Ed25519 asymmetric auth & session verification, polymorphic ARX/CBC string encryption, zero-IAT PEB/export-hash anti-debug guards, full MSVC CFG/LTCG/RTTI/PDB hardening, and removal of config authServerUrl/offline-key leaks."
   },
   "aupiano": {
-    "version": "1.0.1",
-    "notes": "AuPiano Engine v1.0.1: Unified suite SSO & live global Sign-Out watcher, strict per-tool whitelist verification, hidden HWID UI, enhanced compile-time obfuscation, and aligned PE/manifest versioning."
+    "version": "1.0.2",
+    "notes": "AuPiano Engine v1.0.2: Ed25519 asymmetric auth & session verification, polymorphic ARX/CBC string encryption, zero-IAT PEB/export-hash anti-debug guards, full MSVC CFG/LTCG/RTTI/PDB hardening, and removal of offline-key leaks."
   },
   "guitar": {
-    "version": "0.1.1.0",
+    "version": "0.1.2.0",
     "enc": "GuitarEngine.enc",
     "exe": "GuitarEngine.exe",
-    "notes": "Guitar Engine v0.1.1.0: Integrated unified suite SSO & live global Sign-Out gate, strict per-tool whitelist verification, hidden HWID UI, and compile-time obfuscation."
+    "notes": "Guitar Engine v0.1.2.0: Ed25519 asymmetric auth & session verification, polymorphic ARX/CBC string encryption, zero-IAT PEB/export-hash anti-debug guards, full MSVC CFG/LTCG/RTTI/PDB hardening, and zero visible backend URLs."
   },
   "shooting": {
-    "version": "0.6.0.0",
+    "version": "0.6.2.0",
     "title": "Shooting Star Studio",
     "enc": "shootingstarstudio.enc",
     "exe": "ShootingStarStudio.exe",
     "ready": true,
-    "notes": "Shooting Star Studio v0.6.0.0: Rewrote sequencer into 12 strictly separated L1 / L2 / Space / FX columns with per-track coexisting Start/End markers and separate L1/L2/Space stage paths; added self-contained .star project files with embedded song audio, automatic folder-local Auto-Save, BeatUp-Engine keyboard shortcuts (Ctrl+Alt+A/E/B, Ctrl+S, Ctrl+Shift+S), and exit confirmation dialog."
+    "notes": "Shooting Star Studio v0.6.2.0: Upgraded to Ed25519 asymmetric auth & signed .bue_session v2 verification, removed all backend labels/offline-key paths, trimmed embedded library paths (/d1trimfile), and verified 0-leak raw binary + CFG/ASLR/DEP security audit."
   }
 }
