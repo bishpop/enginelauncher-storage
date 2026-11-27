@@ -4,8 +4,8 @@
     "notes": "Engine Launcher v1.3.7.0:\n• Added BeatUp AutoChart v1.0 (AI BeatUp Chart Generator — interactive console & CLI with multi-seed generation, BPM detection, SLK/SSC export, and Ed25519+DPAPI session security).\n• Crash & Startup Fixes: Replaced PEB-walked ntdll calls with CFG-safe Win32 APIs across all C++ engines, added top-level SEH + try/catch error dialogs (zero silent crashes), and added global WPF exception & launch error dialogs.\n• BeatUp Engine v1.5.5.0 Updates: Upgraded trained ChartAssistant AI model & pattern synthesis, improved Auditor validation, audio-less SDL fallback, and DPAPI+Ed25519 security.\n• Uninstaller Fix: Both the Setup Uninstaller and in-app Full Uninstall now cleanly remove ALL installed apps (including ACV Unpacker, Silencer + Explorer context menu keys + native cache, and BeatUp AutoChart)."
   },
   "beatup": {
-    "version": "1.5.5.0",
-    "notes": "BeatUp Engine v1.5.5.0:\n• Upgraded trained ChartAssistant AI model (ChartModelData) for improved BeatUp chart generation & pattern authenticity.\n• Companion tool BeatUp AutoChart v1.0 now available directly in Engine Launcher.\n• Added top-level SEH + C++ try/catch crash dialogs (no more silent exits on startup or runtime errors) + CFG-safe startup fix + audio-less SDL fallback.\n• Hardened Windows DPAPI + Ed25519 session security and HTTPS-only auth."
+    "version": "1.5.5.1",
+    "notes": "BeatUp Engine v1.5.5.1:\n• Fixed 0xC0000005 crash dialog on exit (now releases active AppState and AssetManager textures cleanly before SDL_DestroyRenderer).\n• Upgraded trained ChartAssistant AI model (ChartModelData) + companion BeatUp AutoChart v1.0 in Engine Launcher.\n• Top-level SEH + try/catch error dialogs, CFG-safe startup, audio-less SDL fallback, and DPAPI+Ed25519 session security."
   },
   "autochart": {
     "version": "1.0",
@@ -28,18 +28,18 @@
     "notes": "Au Converter v1.5.5: Added Windows DPAPI (CryptProtectData/CryptUnprotectData) .bue_session encryption for seamless Suite SSO."
   },
   "onetwo": {
-    "version": "0.2.7.0",
-    "notes": "One Two Party Engine v0.2.7.0: Added top-level SEH + C++ try/catch crash dialogs (no silent exits) alongside CFG-safe startup and DPAPI+Ed25519 session security."
+    "version": "0.2.7.1",
+    "notes": "One Two Party Engine v0.2.7.1: Fixed multiple 0xC0000005 crash dialogs on exit (fixed ImGui FontDataOwnedByAtlas on embedded font resource and released AppState + AssetManager textures before SDL_DestroyRenderer)."
   },
   "aupiano": {
     "version": "1.0.5",
     "notes": "AuPiano Engine v1.0.5: Added top-level SEH + C++ try/catch crash dialogs (no silent exits) alongside CFG-safe startup and DPAPI+Ed25519 session security."
   },
   "guitar": {
-    "version": "0.1.5.0",
+    "version": "0.1.5.1",
     "enc": "GuitarEngine.enc",
     "exe": "GuitarEngine.exe",
-    "notes": "Guitar Engine v0.1.5.0: Added top-level SEH + C++ try/catch crash dialogs (no silent exits), SDL audio/renderer fallbacks, CFG-safe startup, and DPAPI+Ed25519 session security."
+    "notes": "Guitar Engine v0.1.5.1: Fixed 0xC0000005 shutdown crash (releases AppState + AssetManager textures before SDL_DestroyRenderer), plus top-level crash dialogs, SDL fallbacks, and DPAPI+Ed25519 security."
   },
   "shooting": {
     "version": "0.6.5.0",
