@@ -4,16 +4,16 @@
     "notes": "Engine Launcher v1.3.7.0:\n• Added BeatUp AutoChart v1.0 (AI BeatUp Chart Generator — interactive console & CLI with multi-seed generation, BPM detection, SLK/SSC export, and Ed25519+DPAPI session security).\n• Crash & Startup Fixes: Replaced PEB-walked ntdll calls with CFG-safe Win32 APIs across all C++ engines, added top-level SEH + try/catch error dialogs (zero silent crashes), and added global WPF exception & launch error dialogs.\n• BeatUp Engine v1.5.5.0 Updates: Upgraded trained ChartAssistant AI model & pattern synthesis, improved Auditor validation, audio-less SDL fallback, and DPAPI+Ed25519 security.\n• Uninstaller Fix: Both the Setup Uninstaller and in-app Full Uninstall now cleanly remove ALL installed apps (including ACV Unpacker, Silencer + Explorer context menu keys + native cache, and BeatUp AutoChart)."
   },
   "beatup": {
-    "version": "1.5.5.1",
-    "notes": "BeatUp Engine v1.5.5.1:\n• Fixed 0xC0000005 crash dialog on exit (now releases active AppState and AssetManager textures cleanly before SDL_DestroyRenderer).\n• Upgraded trained ChartAssistant AI model (ChartModelData) + companion BeatUp AutoChart v1.0 in Engine Launcher.\n• Top-level SEH + try/catch error dialogs, CFG-safe startup, audio-less SDL fallback, and DPAPI+Ed25519 session security."
+    "version": "1.5.6.0",
+    "notes": "BeatUp Engine v1.5.6.0:\n• Security Hardening (Offset & SLK): Obfuscated all remaining SYLK export/validation strings, lane-key mapping table, offset/ChartAssistant strings, and .bu project serializer keys, and stripped all internal debug/console logs from Release builds.\n• Fixed 0xC0000005 crash dialog on exit (clean AppState & AssetManager teardown before SDL_DestroyRenderer).\n• Upgraded trained ChartAssistant AI model + companion BeatUp AutoChart v1.0.1 in Engine Launcher."
   },
   "autochart": {
-    "version": "1.0",
+    "version": "1.0.1",
     "title": "BeatUp AutoChart",
     "enc": "BeatUpAutoChart.enc",
     "exe": "BeatUpAutoChart.exe",
     "ready": true,
-    "notes": "BeatUp AutoChart v1.0: Interactive console & CLI BeatUp auto-charter powered by the trained ChartAssistant AI model with multi-seed generation, BPM detection, Auditor checks, SLK/SSC export, top-level crash dialogs, and Ed25519+DPAPI session protection."
+    "notes": "BeatUp AutoChart v1.0.1: Hardened SLK writer & obfuscated lane-key mapping table, plus interactive console & CLI AI chart generation with Ed25519+DPAPI session security."
   },
   "ballroom": {
     "version": "1.1.5",
