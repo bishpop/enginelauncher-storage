@@ -42,12 +42,12 @@
     "notes": "Guitar Engine v0.1.5.1: Fixed 0xC0000005 shutdown crash (releases AppState + AssetManager textures before SDL_DestroyRenderer), plus top-level crash dialogs, SDL fallbacks, and DPAPI+Ed25519 security."
   },
   "shooting": {
-    "version": "0.6.5.0",
+    "version": "0.6.6.0",
     "title": "Shooting Star Studio",
     "enc": "shootingstarstudio.enc",
     "exe": "ShootingStarStudio.exe",
     "ready": true,
-    "notes": "Shooting Star Studio v0.6.5.0: Added top-level SEH + C++ try/catch crash dialogs (no silent exits) alongside CFG-safe startup and DPAPI+Ed25519 session security."
+    "notes": "Shooting Star Studio v0.6.6.0:\n• Fixed Start-Star ('1'/'2') placement in exported .slk charts: uses official Audition 256 px lead distance at 8 ticks (32 px/tick) with border-safe angle fallback, proportional scaling on tight lead-ins, R=0 for Start markers, and 1:1 Studio gameplay preview alignment.\n• Redesigned Top Ribbon: 44px theme-aware studio bar with Shooting Star emblem, segmented Charter/Gameplay switcher, active chart & difficulty chip, harmonized status pills, and crisp vector icons.\n• Redesigned Profile Overview & Dropdown: fully theme-aware Profile Hub with elevated identity hero, 4-card workspace telemetry strip, avatar/emblem studio, and security/tools summary."
   },
   "acv": {
     "version": "1.0.1",
