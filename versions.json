@@ -50,11 +50,11 @@
     "notes": "Shooting Star Studio v0.6.6.0:\n• Fixed Start-Star ('1'/'2') placement in exported .slk charts: uses official Audition 256 px lead distance at 8 ticks (32 px/tick) with border-safe angle fallback, proportional scaling on tight lead-ins, R=0 for Start markers, and 1:1 Studio gameplay preview alignment.\n• Redesigned Top Ribbon: 44px theme-aware studio bar with Shooting Star emblem, segmented Charter/Gameplay switcher, active chart & difficulty chip, harmonized status pills, and crisp vector icons.\n• Redesigned Profile Overview & Dropdown: fully theme-aware Profile Hub with elevated identity hero, 4-card workspace telemetry strip, avatar/emblem studio, and security/tools summary."
   },
   "acv": {
-    "version": "2.0.0",
+    "version": "2.1.0",
     "title": "ACV Unpacker",
     "enc": "AcvUnpacker.enc",
     "exe": "AcvUnpacker.exe",
     "ready": true,
-    "notes": "ACV Unpacker v2.0.0: All-in-One Audition ACV Explorer, Multi-Archive VFS & Converter Studio (MoveOn, ABS, WIA 0xFF7F/0xFF80), DDS/SLK support, custom key profiles, ConfuserEx obfuscation, and DPAPI+Ed25519 Suite SSO."
+    "notes": "ACV Unpacker v2.1.0 (Rust + Tauri 2): Native standalone rewrite with zero external DLL dependencies, zero embedded archive keys (Cloudflare D1-backed key leasing & sealed TOC conversion via /api/acv/*), Multi-Archive VFS Explorer & Repacker Studio (MoveOn, ABS, WIA 0xFF7F/0xFF80), DDS/SLK preview & export, DPAPI+Ed25519 Suite SSO, and zeroized in-memory key handling."
   }
 }
