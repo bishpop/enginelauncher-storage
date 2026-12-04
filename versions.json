@@ -1,7 +1,7 @@
 {
   "launcher": {
-    "version": "1.3.7.0",
-    "notes": "Engine Launcher v1.3.7.0:\n• Added BeatUp AutoChart v1.0 (AI BeatUp Chart Generator — interactive console & CLI with multi-seed generation, BPM detection, SLK/SSC export, and Ed25519+DPAPI session security).\n• Crash & Startup Fixes: Replaced PEB-walked ntdll calls with CFG-safe Win32 APIs across all C++ engines, added top-level SEH + try/catch error dialogs (zero silent crashes), and added global WPF exception & launch error dialogs.\n• BeatUp Engine v1.5.5.0 Updates: Upgraded trained ChartAssistant AI model & pattern synthesis, improved Auditor validation, audio-less SDL fallback, and DPAPI+Ed25519 security.\n• Uninstaller Fix: Both the Setup Uninstaller and in-app Full Uninstall now cleanly remove ALL installed apps (including ACV Unpacker, Silencer + Explorer context menu keys + native cache, and BeatUp AutoChart)."
+    "version": "1.4.0.0",
+    "notes": "Engine Launcher v1.4.0.0 (Rust + Tauri 2 Rewrite):\n• Completely rewritten in native Rust + Tauri 2 (standalone single-file executable with zero external DLLs, eliminating WPF UI/threading bugs and ConfuserEx AV false positives).\n• Full BeatUp Suite SSO parity: DPAPI-encrypted .bue_session, Ed25519 signature verification on auth & vault-key delivery, HWID binding, Forgot/Reset Password flow, and live Discord Access Request banner.\n• Hardened Release Binary: Compile-time string obfuscation (obfstr + ArxVault), CFG-safe dynamic debugger checks, zeroized in-memory keys/tokens, stripped symbols, and remapped build paths.\n• Upgraded UI: Crisp native glass window (Acrylic / Blur / Clear), all 10 suite tools with high-res icons, streaming download progress, Engine Settings (Profile + 256px Avatar, Hub compact mode, Connection diagnostics, Full Uninstall), and full Theme & Color Studio."
   },
   "beatup": {
     "version": "1.5.6.0",
