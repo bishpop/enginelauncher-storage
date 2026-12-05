@@ -16,8 +16,8 @@
     "notes": "BeatUp AutoChart v1.0.1: Hardened SLK writer & obfuscated lane-key mapping table, plus interactive console & CLI AI chart generation with Ed25519+DPAPI session security."
   },
   "ballroom": {
-    "version": "1.1.5",
-    "notes": "Ballroom Converter v1.1.5: Added top-level SEH + C++ try/catch crash dialogs (no silent exits) alongside CFG-safe startup and DPAPI+Ed25519 session security."
+    "version": "2.0.0",
+    "notes": "Ballroom Converter v2.0.0:\n• Complete native redesign with frameless Glass Studio UI (Win32 Acrylic / Blur / Clear), Engine Settings & shared 256px Profile Avatar, and 13-color Theme Studio.\n• Integrated Silencer Clean-Room Tempo & Beat-0 Offset DSP engine for multi-candidate BPM detection alongside native .ogg/.mp3/.wav/.flac decoding.\n• Interactive 60 FPS Madi Waveform & Timeline player (zoom, pan, seek, hover crosshair), clickable Pattern Matrix, inline Chart Steps editor, and synchronized Side-by-Side SLK Split-View (Classic vs. Couple).\n• Full Audition Ballroom parity (all 7 styles / 245 moves, Audition Hello Law, exact CP949 Excel SYLK export, 1-click ballroommusic.slk row copy), zero external DLL dependencies, and hardened DPAPI+Ed25519 Suite SSO."
   },
   "silencer": {
     "version": "2.2.4",
