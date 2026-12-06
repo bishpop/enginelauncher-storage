@@ -1,7 +1,7 @@
 {
   "launcher": {
-    "version": "1.4.0.0",
-    "notes": "Engine Launcher v1.4.0.0 (Rust + Tauri 2 Rewrite):\n• Completely rewritten in native Rust + Tauri 2 (standalone single-file executable with zero external DLLs, eliminating WPF UI/threading bugs and ConfuserEx AV false positives).\n• Full BeatUp Suite SSO parity: DPAPI-encrypted .bue_session, Ed25519 signature verification on auth & vault-key delivery, HWID binding, Forgot/Reset Password flow, and live Discord Access Request banner.\n• Hardened Release Binary: Compile-time string obfuscation (obfstr + ArxVault), CFG-safe dynamic debugger checks, zeroized in-memory keys/tokens, stripped symbols, and remapped build paths.\n• Upgraded UI: Crisp native glass window (Acrylic / Blur / Clear), all 10 suite tools with high-res icons, streaming download progress, Engine Settings (Profile + 256px Avatar, Hub compact mode, Connection diagnostics, Full Uninstall), and full Theme & Color Studio."
+    "version": "1.4.1.0",
+    "notes": "Engine Launcher v1.4.1.0:\n• Added Beta Release Channel support for Shooting Star Studio (shootingstarstudio_beta.enc): toggle Beta ON in the Hub header or Settings to switch cleanly to Shooting Star Studio v1.0 Beta, and toggle Beta OFF to restore the stable build.\n• Data-driven manifest beta overrides (<tool>_beta) so non-beta tools stay cleanly on stable."
   },
   "beatup": {
     "version": "1.6.1",
@@ -48,6 +48,14 @@
     "exe": "ShootingStarStudio.exe",
     "ready": true,
     "notes": "Shooting Star Studio v0.6.6.0:\n• Fixed Start-Star ('1'/'2') placement in exported .slk charts: uses official Audition 256 px lead distance at 8 ticks (32 px/tick) with border-safe angle fallback, proportional scaling on tight lead-ins, R=0 for Start markers, and 1:1 Studio gameplay preview alignment.\n• Redesigned Top Ribbon: 44px theme-aware studio bar with Shooting Star emblem, segmented Charter/Gameplay switcher, active chart & difficulty chip, harmonized status pills, and crisp vector icons.\n• Redesigned Profile Overview & Dropdown: fully theme-aware Profile Hub with elevated identity hero, 4-card workspace telemetry strip, avatar/emblem studio, and security/tools summary."
+  },
+  "shooting_beta": {
+    "version": "1.0.0.0",
+    "title": "Shooting Star Studio",
+    "enc": "shootingstarstudio_beta.enc",
+    "exe": "ShootingStarStudio.exe",
+    "ready": true,
+    "notes": "Shooting Star Studio v1.0.0.0 BETA (Rust + Tauri 2):\n• Beat-Aware Chart Assistant: Multi-band PCM DSP beat/energy analyzer with live sparkline, 12 beat-matched geometric shapes, and authentic START1/START2/END/AUTO/HIDDEN/FINISH choreography (Hard 6K + Normal 4K, 0 validation errors).\n• Gameplay Interactive Timeline Scrubber: Docked timeline bar in F1 Gameplay with note-density visualization, Finish/Auto/Hidden markers, hover time & MADI readout, and instant click/drag seeking.\n• Playable 1-Lane = 1-Button Signature Patterns: Sequential relay scheduling across L1/L2 (press 1 button -> next Start launches cleanly with proportional velocity, zero overlapping starts, and fixed late-window hit judging).\n• Hardened Release Binary: Compile-time string obfuscation (obfstr + ArxVault), CFG-safe anti-debugger check, LTO + stripped release build, and DPAPI+Ed25519 Suite SSO."
   },
   "acv": {
     "version": "2.1.0",
