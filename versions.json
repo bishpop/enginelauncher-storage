@@ -7,6 +7,14 @@
     "version": "1.6.1",
     "notes": "BeatUp Engine v1.6.1:\n• Complete F2 Chart Editor & Ribbon Redesign (Zero Glow): Rounded 5px studio menus & pixel-aligned submenus with minimal chevrons, compact REC & Chart Health dropdown left of Snap (Snap & AUTO always visible), sleek flat F2 inline scrubber, keycap lane headers (3+3 | SP | F), minimap viewport bracket, Madi badges, flat studio receptor bar, and snap-cell hover cursor.\n• Crisp 1:1 Native Rendering & Window Fixes: Eliminated pixelation when maximizing/resizing (native renderer output sync + linear scaling + 2x font oversampling), disabled accidental fullscreen/maximize on titlebar double-click (F11 / Options only), work-area maximize preserving the taskbar, and multi-monitor F11 support.\n• Secure Engine Suite Silencer Integration: 'Open Silencer...' now strictly verifies live online Ed25519 Silencer permission first (fail-closed offline) and launches only the Engine Suite apps\\Silencer\\Silencer.exe binary."
   },
+  "beatup_beta": {
+    "version": "1.7.0",
+    "title": "BeatUp Engine",
+    "enc": "buenginebeta.enc",
+    "exe": "BeatUpEngine.exe",
+    "ready": true,
+    "notes": "BeatUp Engine v1.7.0 BETA:\n• Custom Assets Sound Fix & Standard Fallback: Built-in standard sounds now always load and play reliably when Custom Assets are enabled — custom files in custom_assets/sounds/ override only the specific sounds you replace, with automatic standard fallback if a custom file is unreadable, live [>] sound preview buttons, Custom override badges, and instant live reload without restarting.\n• Command Palette (Ctrl+K) & Quick-Start Hub: Fuzzy-search any editor action, view mode, snap setting, tool, or bookmark from one keyboard-first palette, plus File -> Recent Projects (last 8 projects) and a clean empty-workspace quick-start card.\n• A-B Practice & Charting Loop ([ / ] / \\): Mark Loop A and Loop B directly on the F2 timeline scrubber and loop any section cleanly at any playback speed with synchronized AutoPlay/PlayState.\n• Chart Analytics (Ctrl+Shift+A), Options Search & Quick Bookmarks (Ctrl+1..9): Inspect Average & Peak NPS (with 1-click Jump to Peak MADI), Left/Right hand balance, 8-lane distribution bar chart, sidebar settings search, and sleek bottom-center non-blocking toasts."
+  },
   "autochart": {
     "version": "1.0.1",
     "title": "BeatUp AutoChart",
