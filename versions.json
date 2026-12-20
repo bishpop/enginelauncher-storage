@@ -1,7 +1,7 @@
 {
   "launcher": {
-    "version": "1.4.1.0",
-    "notes": "Engine Launcher v1.4.1.0:\n• Added Beta Release Channel support for Shooting Star Studio (shootingstarstudio_beta.enc): toggle Beta ON in the Hub header or Settings to switch cleanly to Shooting Star Studio v1.0 Beta, and toggle Beta OFF to restore the stable build.\n• Data-driven manifest beta overrides (<tool>_beta) so non-beta tools stay cleanly on stable."
+    "version": "1.5.0.0",
+    "notes": "Engine Launcher v1.5.0.0:\n• Added TBM Forge (tbm) to the BeatUp Engine Suite with dedicated TBM permission gating, ARX-encrypted vault package support (TbmForge.enc), and custom icon.\n• Removed the unlimited wishlist flow: new accounts register empty with zero downloads and get strictly ONE Discord Webhook access request ping per HWID.\n• Enforced permanent per-HWID ping lock in Cloudflare KV and Engine Launcher UI once the single request is sent."
   },
   "beatup": {
     "version": "1.7.3",
@@ -66,11 +66,19 @@
     "notes": "Shooting Star Studio v1.1.7b_7070 (Major Feature & Pre-Flight Release · Rust + Tauri 2):\n• Split Gen Tab (Random Chart | BeatUp .slk Studio): Clean segmented mode switcher with direct 1-click BeatUp .slk import & automatic context switch.\n• Dedicated Options Tab & Tab Auto-Wrap START/END: Closing a Tab selection automatically marks missing START & END (toggleable ON/OFF in Options), plus Pattern Presets, Auto-Start, and Brush settings.\n• Stage Choreo-Brush (B) + Floating Stage Toolbar: Draw a freehand curve on the 1024x768 Stage and auto-snap notes along arc length at exact 32 px/tick (optional Dual-Lane L1/L2 Mirror).\n• Pattern- & Lane-Coherent Spacebar Generator: Spacebar chains (S1/S2) now complement arrow zones, motifs & flow directions cleanly while keeping >= 88 px clearance over +/-28 ticks.\n• Audition 2026 Pre-Flight Safety Audit + Live Health Strip: Live Coins (>=30), L2 Dance chains, Intro-Card M4+ guard (>=64 ticks), 6-tick chain gap check, 16-bit tick guard, and fixed UNTERMINATED_CHAIN 1-click Fix END banner.\n• 3-in-1 Difficulty Sync (Hard 6K -> Normal 4K & Easy 2K), Simultaneous Chords (L1+L2), AutoTrigger ('A') Showtime-Chains, 1-Tick-Burst Alternator (L1 <-> L2), Live Pattern Mini-Preview, ShootingStarMusic.slk Row Copy & Gameplay Finish particle trail."
   },
   "acv": {
-    "version": "2.1.0",
+    "version": "2.1.1",
     "title": "ACV Unpacker",
     "enc": "AcvUnpacker.enc",
     "exe": "AcvUnpacker.exe",
     "ready": true,
-    "notes": "ACV Unpacker v2.1.0 (Rust + Tauri 2): Native standalone rewrite with zero external DLL dependencies, zero embedded archive keys (Cloudflare D1-backed key leasing & sealed TOC conversion via /api/acv/*), Multi-Archive VFS Explorer & Repacker Studio (MoveOn, ABS, WIA 0xFF7F/0xFF80), DDS/SLK preview & export, DPAPI+Ed25519 Suite SSO, and zeroized in-memory key handling."
+    "notes": "ACV Unpacker v2.1.1 (Rust + Tauri 2):\n• Added automatic Zlib key fallback between data_default and data_ff03_05 for 0xFF01/0xFF02 archives (100% strict payload decryption across AU Peenoise #46..#53 & script/108.acv).\n• Synced BeatUp Suite Ed25519 extSignature normalization for TBM Forge compatibility and aligned lockscreen with the 1-ping-per-HWID Discord request flow."
+  },
+  "tbm": {
+    "version": "1.0.0",
+    "title": "TBM Forge",
+    "enc": "TbmForge.enc",
+    "exe": "TbmForge.exe",
+    "ready": true,
+    "notes": "TBM Forge v1.0.0 (Rust + Tauri 2 · Created by AudiModz, Modified by Sanya):\n• Native single-file TBM / ABM to OGG converter with zero external DLLs, custom glassmorphic UI, and shared Suite Theme Studio.\n• Supports ABM_V3 (Audition Brasil), TBM v2.1, TBM v1, TBM v2 XOR, classic ABM, and 6 AU Peenoise ARX/CBC Vorbis setup profiles.\n• Hardened with BeatUp Suite DPAPI+Ed25519 SSO (requires TBM permission)."
   }
 }
