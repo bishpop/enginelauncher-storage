@@ -1,84 +1,84 @@
 {
-  "launcher": {
-    "version": "1.5.0.0",
-    "notes": "Engine Launcher v1.5.0.0:\n• Added TBM Forge (tbm) to the BeatUp Engine Suite with dedicated TBM permission gating, ARX-encrypted vault package support (TbmForge.enc), and custom icon.\n• Removed the unlimited wishlist flow: new accounts register empty with zero downloads and get strictly ONE Discord Webhook access request ping per HWID.\n• Enforced permanent per-HWID ping lock in Cloudflare KV and Engine Launcher UI once the single request is sent."
-  },
-  "beatup": {
-    "version": "1.7.3",
-    "notes": "BeatUp Engine v1.7.3 (Stable):\n• Locked 1000 FPS Across All Modes & Auditor Mode: Eliminated per-frame WASAPI COM stalls (ma_device_get_name), added zero-cost AudioService::isSongLoaded() across all EditorState hot paths, ImGui clip-rect deduplication & lane batching, baked Mini-Waveform, dGPU preference, and drift-compensated 1000 FPS pacer.\n• Hanami Dusk Asset Pack & Native Multi-Frame GIF Support: 154-sprite 1:1 Hanami Dusk pack + static Hanami Dusk Sanctuary wallpaper, native WIC multi-frame GIF playback across backgrounds & custom_assets/, 4 animated GIF backgrounds, and Hanami Dusk default theme.\n• Pro Charting Toolkit: Custom Assets sound fix + live preview, Command Palette (Ctrl+K), A-B Practice Loop ([ / ] / \\), Chart Analytics (Ctrl+Shift+A), Quick-Bookmarks (Ctrl+1..9), Options Search, and secure online-gated Engine Suite Silencer integration."
-  },
-  "beatup_beta": {
-    "version": "2.0.2",
-    "title": "BeatUp Engine",
-    "enc": "buenginebeta.enc",
-    "exe": "BeatUpEngine.exe",
-    "ready": true,
-    "notes": "BeatUp Engine v2.0.2 BETA (7 New Elemental & Anime Seasonal Packs, Seamless Infinite-Loop Backgrounds & Adaptive Season Mode):\n• 3 Eye-Friendly Elemental Packs: Forest Sanctuary (moss-emerald forest + fireflies), Ocean Tide (serene cerulean bay + water ripples), and Solar Flame (warm terracotta-amber-gold lantern sanctuary + rising embers) — each with custom 1:1 black bars, custom chance badges, bespoke bar & score HUD animations, and seamless zero-cut anime infinite-loop GIF backgrounds.\n• 4 Anime Seasonal Packs & Adaptive Season Mode: Spring Bloom (sprouting fresh leaves & buds), Summer Canopy (bright sunshine & full lush green tree), Autumn Maple (falling 5-point maple leaves), and Winter Snowfall (serene snow twilight & falling crystals). Toggle Adaptive Season Mode in Options > General > Appearance to automatically match the real calendar season.\n• Includes all v2.0.1 highlights: Hidden Mode (anonymous ribbon), new frameless Chibi Bear icon, sealed right-edge lane cover, floating Score Dock, dual 4:3 / 16:9 modes & fluid Pro-Studio menu."
-  },
-  "autochart": {
-    "version": "1.0.1",
-    "title": "BeatUp AutoChart",
-    "enc": "BeatUpAutoChart.enc",
-    "exe": "BeatUpAutoChart.exe",
-    "ready": true,
-    "notes": "BeatUp AutoChart v1.0.1: Hardened SLK writer & obfuscated lane-key mapping table, plus interactive console & CLI AI chart generation with Ed25519+DPAPI session security."
-  },
-  "ballroom": {
-    "version": "2.0.0",
-    "notes": "Ballroom Converter v2.0.0:\n• Complete native redesign with frameless Glass Studio UI (Win32 Acrylic / Blur / Clear), Engine Settings & shared 256px Profile Avatar, and 13-color Theme Studio.\n• Integrated Silencer Clean-Room Tempo & Beat-0 Offset DSP engine for multi-candidate BPM detection alongside native .ogg/.mp3/.wav/.flac decoding.\n• Interactive 60 FPS Madi Waveform & Timeline player (zoom, pan, seek, hover crosshair), clickable Pattern Matrix, inline Chart Steps editor, and synchronized Side-by-Side SLK Split-View (Classic vs. Couple).\n• Full Audition Ballroom parity (all 7 styles / 245 moves, Audition Hello Law, exact CP949 Excel SYLK export, 1-click ballroommusic.slk row copy), zero external DLL dependencies, and hardened DPAPI+Ed25519 Suite SSO."
-  },
-  "silencer": {
-    "version": "2.2.4",
-    "notes": "Silencer v2.2.4: Added Windows DPAPI (CryptProtectData/CryptUnprotectData) .bue_session encryption for seamless Suite SSO and enforced strong password policy (min. 8 chars + 1 special char)."
-  },
-  "auconverter": {
-    "version": "1.5.5",
-    "notes": "Au Converter v1.5.5: Added Windows DPAPI (CryptProtectData/CryptUnprotectData) .bue_session encryption for seamless Suite SSO."
-  },
-  "onetwo": {
-    "version": "0.2.7.1",
-    "notes": "One Two Party Engine v0.2.7.1: Fixed multiple 0xC0000005 crash dialogs on exit (fixed ImGui FontDataOwnedByAtlas on embedded font resource and released AppState + AssetManager textures before SDL_DestroyRenderer)."
-  },
-  "aupiano": {
-    "version": "1.0.5",
-    "notes": "AuPiano Engine v1.0.5: Added top-level SEH + C++ try/catch crash dialogs (no silent exits) alongside CFG-safe startup and DPAPI+Ed25519 session security."
-  },
-  "guitar": {
-    "version": "0.1.5.1",
-    "enc": "GuitarEngine.enc",
-    "exe": "GuitarEngine.exe",
-    "notes": "Guitar Engine v0.1.5.1: Fixed 0xC0000005 shutdown crash (releases AppState + AssetManager textures before SDL_DestroyRenderer), plus top-level crash dialogs, SDL fallbacks, and DPAPI+Ed25519 security."
-  },
-  "shooting": {
-    "version": "0.6.6.0",
-    "title": "Shooting Star Studio",
-    "enc": "shootingstarstudio.enc",
-    "exe": "ShootingStarStudio.exe",
-    "ready": true,
-    "notes": "Shooting Star Studio v0.6.6.0:\n• Fixed Start-Star ('1'/'2') placement in exported .slk charts: uses official Audition 256 px lead distance at 8 ticks (32 px/tick) with border-safe angle fallback, proportional scaling on tight lead-ins, R=0 for Start markers, and 1:1 Studio gameplay preview alignment.\n• Redesigned Top Ribbon: 44px theme-aware studio bar with Shooting Star emblem, segmented Charter/Gameplay switcher, active chart & difficulty chip, harmonized status pills, and crisp vector icons.\n• Redesigned Profile Overview & Dropdown: fully theme-aware Profile Hub with elevated identity hero, 4-card workspace telemetry strip, avatar/emblem studio, and security/tools summary."
-  },
-  "shooting_beta": {
-    "version": "1.1.7b_7070",
-    "title": "Shooting Star Studio",
-    "enc": "shootingstarstudio_beta.enc",
-    "exe": "ShootingStarStudio.exe",
-    "ready": true,
-    "notes": "Shooting Star Studio v1.1.7b_7070 (Major Feature & Pre-Flight Release · Rust + Tauri 2):\n• Split Gen Tab (Random Chart | BeatUp .slk Studio): Clean segmented mode switcher with direct 1-click BeatUp .slk import & automatic context switch.\n• Dedicated Options Tab & Tab Auto-Wrap START/END: Closing a Tab selection automatically marks missing START & END (toggleable ON/OFF in Options), plus Pattern Presets, Auto-Start, and Brush settings.\n• Stage Choreo-Brush (B) + Floating Stage Toolbar: Draw a freehand curve on the 1024x768 Stage and auto-snap notes along arc length at exact 32 px/tick (optional Dual-Lane L1/L2 Mirror).\n• Pattern- & Lane-Coherent Spacebar Generator: Spacebar chains (S1/S2) now complement arrow zones, motifs & flow directions cleanly while keeping >= 88 px clearance over +/-28 ticks.\n• Audition 2026 Pre-Flight Safety Audit + Live Health Strip: Live Coins (>=30), L2 Dance chains, Intro-Card M4+ guard (>=64 ticks), 6-tick chain gap check, 16-bit tick guard, and fixed UNTERMINATED_CHAIN 1-click Fix END banner.\n• 3-in-1 Difficulty Sync (Hard 6K -> Normal 4K & Easy 2K), Simultaneous Chords (L1+L2), AutoTrigger ('A') Showtime-Chains, 1-Tick-Burst Alternator (L1 <-> L2), Live Pattern Mini-Preview, ShootingStarMusic.slk Row Copy & Gameplay Finish particle trail."
-  },
-  "acv": {
-    "version": "2.1.1",
-    "title": "ACV Unpacker",
-    "enc": "AcvUnpacker.enc",
-    "exe": "AcvUnpacker.exe",
-    "ready": true,
-    "notes": "ACV Unpacker v2.1.1 (Rust + Tauri 2):\n• Added automatic Zlib key fallback between data_default and data_ff03_05 for 0xFF01/0xFF02 archives (100% strict payload decryption across AU Peenoise #46..#53 & script/108.acv).\n• Synced BeatUp Suite Ed25519 extSignature normalization for TBM Forge compatibility and aligned lockscreen with the 1-ping-per-HWID Discord request flow."
-  },
-  "tbm": {
-    "version": "1.0.0",
-    "title": "TBM Forge",
-    "enc": "TbmForge.enc",
-    "exe": "TbmForge.exe",
-    "ready": true,
-    "notes": "TBM Forge v1.0.0 (Rust + Tauri 2 · Created by AudiModz, Modified by Sanya):\n• Native single-file TBM / ABM to OGG converter with zero external DLLs, custom glassmorphic UI, and shared Suite Theme Studio.\n• Supports ABM_V3 (Audition Brasil), TBM v2.1, TBM v1, TBM v2 XOR, classic ABM, and 6 AU Peenoise ARX/CBC Vorbis setup profiles.\n• Hardened with BeatUp Suite DPAPI+Ed25519 SSO (requires TBM permission)."
-  }
+    "launcher":  {
+                     "version":  "1.5.0.0",
+                     "notes":  "Engine Launcher v1.5.0.0:\n• Added TBM Forge (tbm) to the BeatUp Engine Suite with dedicated TBM permission gating, ARX-encrypted vault package support (TbmForge.enc), and custom icon.\n• Removed the unlimited wishlist flow: new accounts register empty with zero downloads and get strictly ONE Discord Webhook access request ping per HWID.\n• Enforced permanent per-HWID ping lock in Cloudflare KV and Engine Launcher UI once the single request is sent."
+                 },
+    "beatup":  {
+                   "version":  "1.7.3",
+                   "notes":  "BeatUp Engine v1.7.3 (Stable):\n• Locked 1000 FPS Across All Modes \u0026 Auditor Mode: Eliminated per-frame WASAPI COM stalls (ma_device_get_name), added zero-cost AudioService::isSongLoaded() across all EditorState hot paths, ImGui clip-rect deduplication \u0026 lane batching, baked Mini-Waveform, dGPU preference, and drift-compensated 1000 FPS pacer.\n• Hanami Dusk Asset Pack \u0026 Native Multi-Frame GIF Support: 154-sprite 1:1 Hanami Dusk pack + static Hanami Dusk Sanctuary wallpaper, native WIC multi-frame GIF playback across backgrounds \u0026 custom_assets/, 4 animated GIF backgrounds, and Hanami Dusk default theme.\n• Pro Charting Toolkit: Custom Assets sound fix + live preview, Command Palette (Ctrl+K), A-B Practice Loop ([ / ] / \\), Chart Analytics (Ctrl+Shift+A), Quick-Bookmarks (Ctrl+1..9), Options Search, and secure online-gated Engine Suite Silencer integration."
+               },
+    "beatup_beta":  {
+                        "version":  "2.0.2",
+                        "title":  "BeatUp Engine",
+                        "enc":  "buenginebeta.enc",
+                        "exe":  "BeatUpEngine.exe",
+                        "ready":  true,
+                        "notes":  "BeatUp Engine v2.0.2 BETA (HD Elemental \u0026 Anime Seasonal Packs, 1000-FPS GPU Infinite-Loop Scenes, 4x-SSAA Frost/Glass Bars \u0026 Themed Combo Tiers):\n• 7 HD Anime Packs \u0026 1000-FPS GPU Loops: Forest Sanctuary, Ocean Tide, Solar Flame, Spring Bloom, Summer Canopy, Autumn Maple \u0026 Winter Snowfall upgraded to razor-sharp 1366x768 24-bit anime art with seamless 1000-FPS GPU ambient particle loops (zero GIF banding, zero hard cuts).\n• 4x-SSAA Architectural Black Bars \u0026 Clean Spacebar: Redesigned all 7 black bar themes with crisp obsidian-glass bevels, lane hairlines \u0026 custom craftsmanship (incl. Winter Frost Design with ice prisms \u0026 6-point snowflakes), and removed the two static flowers from the bottom spacebar.\n• Theme-Matched 100 / 400 / 1000+ Combo Tier Animations \u0026 Adaptive Season Mode: Escalating Gold, Cyan \u0026 Supernova combo tier FX now adapt to every elemental \u0026 seasonal theme with native crests \u0026 particles. Toggle Adaptive Season Mode in Options \u003e General \u003e Appearance to automatically match the calendar season."
+                    },
+    "autochart":  {
+                      "version":  "1.0.1",
+                      "title":  "BeatUp AutoChart",
+                      "enc":  "BeatUpAutoChart.enc",
+                      "exe":  "BeatUpAutoChart.exe",
+                      "ready":  true,
+                      "notes":  "BeatUp AutoChart v1.0.1: Hardened SLK writer \u0026 obfuscated lane-key mapping table, plus interactive console \u0026 CLI AI chart generation with Ed25519+DPAPI session security."
+                  },
+    "ballroom":  {
+                     "version":  "2.0.0",
+                     "notes":  "Ballroom Converter v2.0.0:\n• Complete native redesign with frameless Glass Studio UI (Win32 Acrylic / Blur / Clear), Engine Settings \u0026 shared 256px Profile Avatar, and 13-color Theme Studio.\n• Integrated Silencer Clean-Room Tempo \u0026 Beat-0 Offset DSP engine for multi-candidate BPM detection alongside native .ogg/.mp3/.wav/.flac decoding.\n• Interactive 60 FPS Madi Waveform \u0026 Timeline player (zoom, pan, seek, hover crosshair), clickable Pattern Matrix, inline Chart Steps editor, and synchronized Side-by-Side SLK Split-View (Classic vs. Couple).\n• Full Audition Ballroom parity (all 7 styles / 245 moves, Audition Hello Law, exact CP949 Excel SYLK export, 1-click ballroommusic.slk row copy), zero external DLL dependencies, and hardened DPAPI+Ed25519 Suite SSO."
+                 },
+    "silencer":  {
+                     "version":  "2.2.4",
+                     "notes":  "Silencer v2.2.4: Added Windows DPAPI (CryptProtectData/CryptUnprotectData) .bue_session encryption for seamless Suite SSO and enforced strong password policy (min. 8 chars + 1 special char)."
+                 },
+    "auconverter":  {
+                        "version":  "1.5.5",
+                        "notes":  "Au Converter v1.5.5: Added Windows DPAPI (CryptProtectData/CryptUnprotectData) .bue_session encryption for seamless Suite SSO."
+                    },
+    "onetwo":  {
+                   "version":  "0.2.7.1",
+                   "notes":  "One Two Party Engine v0.2.7.1: Fixed multiple 0xC0000005 crash dialogs on exit (fixed ImGui FontDataOwnedByAtlas on embedded font resource and released AppState + AssetManager textures before SDL_DestroyRenderer)."
+               },
+    "aupiano":  {
+                    "version":  "1.0.5",
+                    "notes":  "AuPiano Engine v1.0.5: Added top-level SEH + C++ try/catch crash dialogs (no silent exits) alongside CFG-safe startup and DPAPI+Ed25519 session security."
+                },
+    "guitar":  {
+                   "version":  "0.1.5.1",
+                   "enc":  "GuitarEngine.enc",
+                   "exe":  "GuitarEngine.exe",
+                   "notes":  "Guitar Engine v0.1.5.1: Fixed 0xC0000005 shutdown crash (releases AppState + AssetManager textures before SDL_DestroyRenderer), plus top-level crash dialogs, SDL fallbacks, and DPAPI+Ed25519 security."
+               },
+    "shooting":  {
+                     "version":  "0.6.6.0",
+                     "title":  "Shooting Star Studio",
+                     "enc":  "shootingstarstudio.enc",
+                     "exe":  "ShootingStarStudio.exe",
+                     "ready":  true,
+                     "notes":  "Shooting Star Studio v0.6.6.0:\n• Fixed Start-Star (\u00271\u0027/\u00272\u0027) placement in exported .slk charts: uses official Audition 256 px lead distance at 8 ticks (32 px/tick) with border-safe angle fallback, proportional scaling on tight lead-ins, R=0 for Start markers, and 1:1 Studio gameplay preview alignment.\n• Redesigned Top Ribbon: 44px theme-aware studio bar with Shooting Star emblem, segmented Charter/Gameplay switcher, active chart \u0026 difficulty chip, harmonized status pills, and crisp vector icons.\n• Redesigned Profile Overview \u0026 Dropdown: fully theme-aware Profile Hub with elevated identity hero, 4-card workspace telemetry strip, avatar/emblem studio, and security/tools summary."
+                 },
+    "shooting_beta":  {
+                          "version":  "1.1.7b_7070",
+                          "title":  "Shooting Star Studio",
+                          "enc":  "shootingstarstudio_beta.enc",
+                          "exe":  "ShootingStarStudio.exe",
+                          "ready":  true,
+                          "notes":  "Shooting Star Studio v1.1.7b_7070 (Major Feature \u0026 Pre-Flight Release · Rust + Tauri 2):\n• Split Gen Tab (Random Chart | BeatUp .slk Studio): Clean segmented mode switcher with direct 1-click BeatUp .slk import \u0026 automatic context switch.\n• Dedicated Options Tab \u0026 Tab Auto-Wrap START/END: Closing a Tab selection automatically marks missing START \u0026 END (toggleable ON/OFF in Options), plus Pattern Presets, Auto-Start, and Brush settings.\n• Stage Choreo-Brush (B) + Floating Stage Toolbar: Draw a freehand curve on the 1024x768 Stage and auto-snap notes along arc length at exact 32 px/tick (optional Dual-Lane L1/L2 Mirror).\n• Pattern- \u0026 Lane-Coherent Spacebar Generator: Spacebar chains (S1/S2) now complement arrow zones, motifs \u0026 flow directions cleanly while keeping \u003e= 88 px clearance over +/-28 ticks.\n• Audition 2026 Pre-Flight Safety Audit + Live Health Strip: Live Coins (\u003e=30), L2 Dance chains, Intro-Card M4+ guard (\u003e=64 ticks), 6-tick chain gap check, 16-bit tick guard, and fixed UNTERMINATED_CHAIN 1-click Fix END banner.\n• 3-in-1 Difficulty Sync (Hard 6K -\u003e Normal 4K \u0026 Easy 2K), Simultaneous Chords (L1+L2), AutoTrigger (\u0027A\u0027) Showtime-Chains, 1-Tick-Burst Alternator (L1 \u003c-\u003e L2), Live Pattern Mini-Preview, ShootingStarMusic.slk Row Copy \u0026 Gameplay Finish particle trail."
+                      },
+    "acv":  {
+                "version":  "2.1.1",
+                "title":  "ACV Unpacker",
+                "enc":  "AcvUnpacker.enc",
+                "exe":  "AcvUnpacker.exe",
+                "ready":  true,
+                "notes":  "ACV Unpacker v2.1.1 (Rust + Tauri 2):\n• Added automatic Zlib key fallback between data_default and data_ff03_05 for 0xFF01/0xFF02 archives (100% strict payload decryption across AU Peenoise #46..#53 \u0026 script/108.acv).\n• Synced BeatUp Suite Ed25519 extSignature normalization for TBM Forge compatibility and aligned lockscreen with the 1-ping-per-HWID Discord request flow."
+            },
+    "tbm":  {
+                "version":  "1.0.0",
+                "title":  "TBM Forge",
+                "enc":  "TbmForge.enc",
+                "exe":  "TbmForge.exe",
+                "ready":  true,
+                "notes":  "TBM Forge v1.0.0 (Rust + Tauri 2 · Created by AudiModz, Modified by Sanya):\n• Native single-file TBM / ABM to OGG converter with zero external DLLs, custom glassmorphic UI, and shared Suite Theme Studio.\n• Supports ABM_V3 (Audition Brasil), TBM v2.1, TBM v1, TBM v2 XOR, classic ABM, and 6 AU Peenoise ARX/CBC Vorbis setup profiles.\n• Hardened with BeatUp Suite DPAPI+Ed25519 SSO (requires TBM permission)."
+            }
 }
