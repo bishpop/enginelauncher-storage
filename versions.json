@@ -1,84 +1,84 @@
 {
-    "launcher": {
-        "version": "1.6.0.0",
-        "notes": "Engine Launcher v1.6.0.0 (Apple WWDC25 Liquid Glass Redesign):\n• Full Liquid Glass UI/UX overhaul with native Windows 11 Acrylic/Blur/Clear, flush DWM corners, pointer-tracked specular refraction, soap-bubble click ripples, gliding glass capsules, and zero-glow Apple/YouTube-style translucent buttons.\n• Added Moonlight Jade (Dark) & Moonlight Jade Light (eye-friendly Catppuccin-style) signature presets alongside Midnight Pearl, Tahoe Frost, and classic themes.\n• Added Compact List View (switchable in Engine Settings > Hub & Options or directly in Suite Hub), Hub Filter Pills & Ctrl+K Search, automatic worldwide Holiday & Season pill, dynamic Charter Name footer, and unified Chibi-Bear Moonlight Jade app icons across all 12 Suite apps."
-    },
-    "beatup": {
-        "version": "2.3.0",
-        "notes": "BeatUp Engine v2.3.0 (Unified Live & Beta Release):\n- Unified Chart Statistics (View > Chart Statistics / Ctrl+Shift+A): Fused Chart Statistics and Chart Analytics into one live-updating Studio panel with Difficulty rating, Total Notes (strictly excluding Finish Moves as indicators only), Avg/Peak NPS, 48-bucket NPS Density Timeline with Finish Move markers, Hand Balance (Left 7/4/1 vs Right 9/6/3), Playable Lane Distribution, and BeatUp pattern/integrity breakdown.\n- Global F-Key Hotkeys & 25/75 Split Default: F1-F8, F10, and F11 now work reliably even while Options (detached or docked) or Diagnostics HUD is open/focused; Split View (F3) now starts at a clean 25/75 Chart/Game ratio by default while staying freely resizable.\n- Liquid Frosted-Glass Studio Polish: Upgraded Playback Speed slider & Beat Offset stepper capsule, Snap/AUTO/[v] soap-bubble pills, Play/Pause/Stop transport controls, scrubber, BPM/BEAT/MADI/COMBO/MAX telemetry bubbles, and fixed-width soap-bubble FPS badge (zero size jitter).\n- Play your chart Redesign & Theme Persistence: Full Background-Adaptive Liquid Frosted Ice-Glass redesign of Song Select, active user background & custom score HUD sprites in Play your chart gameplay, CRLF-safe custom theme loading from theme.ini, and fixed theme/background reset on exiting Play your chart.\n- Movable & Freely Resizable Diagnostics HUD (F10) & Sleek Studio Dropdowns: Drag/resize the Liquid Glass Telemetry HUD anywhere on screen, with permanently cached monospace shortcut pills and clean '...' truncation."
-    },
-    "beatup_beta": {
-        "version": "2.3.2",
-        "title": "BeatUp Engine",
-        "enc": "buenginebeta.enc",
-        "exe": "BeatUpEngine.exe",
-        "ready": true,
-        "notes": "BeatUp Engine v2.3.2 BETA:\n• Unified Moonlight Jade Chibi-Bear multi-size app icon (16..256 px ICO + embedded PNG) matching the BeatUp Engine Suite v1.6 Liquid Glass set.\n• Includes all v2.3.1 BETA features (Read-only .kbe chart import, locked 1000 FPS, global F-keys, 25/75 Split View default, Liquid-Glass Studio & Play your chart)."
-    },
-    "autochart": {
-        "version": "1.0.2",
-        "title": "BeatUp AutoChart",
-        "enc": "BeatUpAutoChart.enc",
-        "exe": "BeatUpAutoChart.exe",
-        "ready": true,
-        "notes": "BeatUp AutoChart v1.0.2: Updated to the unified Moonlight Jade Chibi-Bear multi-size app icon (16..256 px) with hardened SLK writer and DPAPI+Ed25519 session security."
-    },
-    "ballroom": {
-        "version": "2.0.1",
-        "notes": "Ballroom Converter v2.0.1: Updated to the unified Moonlight Jade Chibi-Bear multi-size app icon (16..256 px + titlebar icon) alongside the Rust + Tauri 2 Glass Studio & Silencer DSP engine."
-    },
-    "silencer": {
-        "version": "2.2.5",
-        "notes": "Silencer v2.2.5: Updated to the unified Moonlight Jade Chibi-Bear multi-size app icon (16..256 px) with DPAPI+Ed25519 Suite SSO."
-    },
-    "auconverter": {
-        "version": "1.5.6",
-        "notes": "Au Converter v1.5.6: Updated to the unified Moonlight Jade Chibi-Bear multi-size app icon (16..256 px) with DPAPI+Ed25519 Suite SSO."
-    },
-    "onetwo": {
-        "version": "0.2.7.2",
-        "notes": "One-Two Party Engine v0.2.7.2: Updated to the unified Moonlight Jade Chibi-Bear multi-size app icon (16..256 px + embedded PNG) with clean SDL/ImGui shutdown and DPAPI+Ed25519 security."
-    },
-    "aupiano": {
-        "version": "1.0.6",
-        "notes": "AuPiano Engine v1.0.6: Updated to the unified Moonlight Jade Chibi-Bear multi-size app icon (16..256 px) with SEH/C++ crash safety and DPAPI+Ed25519 Suite SSO."
-    },
-    "guitar": {
-        "version": "0.1.5.2",
-        "enc": "GuitarEngine.enc",
-        "exe": "GuitarEngine.exe",
-        "notes": "Guitar Engine v0.1.5.2: Updated to the unified Moonlight Jade Chibi-Bear multi-size app icon (16..256 px + embedded PNG) with clean shutdown and DPAPI+Ed25519 security."
-    },
-    "shooting": {
-        "version": "0.6.6.1",
-        "title": "Shooting Star Studio",
-        "enc": "shootingstarstudio.enc",
-        "exe": "ShootingStarStudio.exe",
-        "ready": true,
-        "notes": "Shooting Star Studio v0.6.6.1: Updated to the unified Moonlight Jade Chibi-Bear multi-size app icon (16..256 px) with Audition 256px Start-Star SLK export and 44px Top Ribbon."
-    },
-    "shooting_beta": {
-        "version": "1.1.8b_800",
-        "title": "Shooting Star Studio",
-        "enc": "shootingstarstudio_beta.enc",
-        "exe": "ShootingStarStudio.exe",
-        "ready": true,
-        "notes": "Shooting Star Studio v1.1.8b_800 (Rust + Tauri 2 Beta):\n• Updated to the unified Moonlight Jade Chibi-Bear Shooting Star multi-size app icon (16..256 px + titlebar icon).\n• Includes all v1.1.7b_7070 features (Gen Split, Options Tab, Stage Choreo-Brush, Spacebar Generator, Audition 2026 Pre-Flight Audit, 3-in-1 Difficulty Sync, Showtime Chains & Row Copy)."
-    },
-    "acv": {
-        "version": "2.1.2",
-        "title": "ACV Unpacker",
-        "enc": "AcvUnpacker.enc",
-        "exe": "AcvUnpacker.exe",
-        "ready": true,
-        "notes": "ACV Unpacker v2.1.2 (Rust + Tauri 2): Updated to the unified Moonlight Jade Chibi-Bear multi-size app icon (16..256 px + titlebar icon) with automatic Zlib key fallback and D1 key-leasing."
-    },
-    "tbm": {
-        "version": "1.0.1",
-        "title": "TBM Forge",
-        "enc": "TbmForge.enc",
-        "exe": "TbmForge.exe",
-        "ready": true,
-        "notes": "TBM Forge v1.0.1 (Rust + Tauri 2): Updated to the unified Moonlight Jade Chibi-Bear Music-Note multi-size app icon (16..256 px) with zero-DLL TBM/ABM to OGG conversion and DPAPI+Ed25519 Suite SSO."
-    }
+    "launcher":  {
+                     "version":  "1.6.1.0",
+                     "notes":  "Engine Launcher v1.6.1.0:\n• Added Update All button in Suite Hub and Versions \u0026 Updates to batch-update only your authorized installed apps.\n• Refined access request notifications so the confirmation message appears only once and the request bar stays hidden unless you click Request Access.\n• Cleaned up status messages and release notes across the launcher.\n• Includes all v1.6.0.0 improvements (Liquid Glass redesign, Moonlight Jade Dark \u0026 Light themes, Compact List View, Filter Pills \u0026 Ctrl+K Search, Holiday \u0026 Season pill, and unified Chibi-Bear app icons)."
+                 },
+    "beatup":  {
+                   "version":  "2.3.0",
+                   "notes":  "BeatUp Engine v2.3.0 (Unified Live \u0026 Beta Release):\n- Unified Chart Statistics (View \u003e Chart Statistics / Ctrl+Shift+A): Fused Chart Statistics and Chart Analytics into one live-updating Studio panel with Difficulty rating, Total Notes (strictly excluding Finish Moves as indicators only), Avg/Peak NPS, 48-bucket NPS Density Timeline with Finish Move markers, Hand Balance (Left 7/4/1 vs Right 9/6/3), Playable Lane Distribution, and BeatUp pattern/integrity breakdown.\n- Global F-Key Hotkeys \u0026 25/75 Split Default: F1-F8, F10, and F11 now work reliably even while Options (detached or docked) or Diagnostics HUD is open/focused; Split View (F3) now starts at a clean 25/75 Chart/Game ratio by default while staying freely resizable.\n- Liquid Frosted-Glass Studio Polish: Upgraded Playback Speed slider \u0026 Beat Offset stepper capsule, Snap/AUTO/[v] soap-bubble pills, Play/Pause/Stop transport controls, scrubber, BPM/BEAT/MADI/COMBO/MAX telemetry bubbles, and fixed-width soap-bubble FPS badge (zero size jitter).\n- Play your chart Redesign \u0026 Theme Persistence: Full Background-Adaptive Liquid Frosted Ice-Glass redesign of Song Select, active user background \u0026 custom score HUD sprites in Play your chart gameplay, CRLF-safe custom theme loading from theme.ini, and fixed theme/background reset on exiting Play your chart.\n- Movable \u0026 Freely Resizable Diagnostics HUD (F10) \u0026 Sleek Studio Dropdowns: Drag/resize the Liquid Glass Telemetry HUD anywhere on screen, with permanently cached monospace shortcut pills and clean \u0027...\u0027 truncation."
+               },
+    "beatup_beta":  {
+                        "version":  "2.3.2",
+                        "title":  "BeatUp Engine",
+                        "enc":  "buenginebeta.enc",
+                        "exe":  "BeatUpEngine.exe",
+                        "ready":  true,
+                        "notes":  "BeatUp Engine v2.3.2 BETA:\n• Updated to the unified Moonlight Jade Chibi-Bear app icon.\n• Includes all v2.3.1 BETA features (Read-only .kbe chart import, locked 1000 FPS, global F-keys, 25/75 Split View default, Liquid-Glass Studio \u0026 Play your chart)."
+                    },
+    "autochart":  {
+                      "version":  "1.0.2",
+                      "title":  "BeatUp AutoChart",
+                      "enc":  "BeatUpAutoChart.enc",
+                      "exe":  "BeatUpAutoChart.exe",
+                      "ready":  true,
+                      "notes":  "BeatUp AutoChart v1.0.2: Updated to the unified Moonlight Jade Chibi-Bear app icon and improved SLK output stability."
+                  },
+    "ballroom":  {
+                     "version":  "2.0.1",
+                     "notes":  "Ballroom Converter v2.0.1: Updated to the unified Moonlight Jade Chibi-Bear app icon alongside the Glass Studio UI and tempo/offset DSP engine."
+                 },
+    "silencer":  {
+                     "version":  "2.2.5",
+                     "notes":  "Silencer v2.2.5: Updated to the unified Moonlight Jade Chibi-Bear app icon."
+                 },
+    "auconverter":  {
+                        "version":  "1.5.6",
+                        "notes":  "Au Converter v1.5.6: Updated to the unified Moonlight Jade Chibi-Bear app icon."
+                    },
+    "onetwo":  {
+                   "version":  "0.2.7.2",
+                   "notes":  "One-Two Party Engine v0.2.7.2: Updated to the unified Moonlight Jade Chibi-Bear app icon with cleaner shutdown handling."
+               },
+    "aupiano":  {
+                    "version":  "1.0.6",
+                    "notes":  "AuPiano Engine v1.0.6: Updated to the unified Moonlight Jade Chibi-Bear app icon with improved crash safety."
+                },
+    "guitar":  {
+                   "version":  "0.1.5.2",
+                   "enc":  "GuitarEngine.enc",
+                   "exe":  "GuitarEngine.exe",
+                   "notes":  "Guitar Engine v0.1.5.2: Updated to the unified Moonlight Jade Chibi-Bear app icon with cleaner shutdown handling."
+               },
+    "shooting":  {
+                     "version":  "0.6.6.1",
+                     "title":  "Shooting Star Studio",
+                     "enc":  "shootingstarstudio.enc",
+                     "exe":  "ShootingStarStudio.exe",
+                     "ready":  true,
+                     "notes":  "Shooting Star Studio v0.6.6.1: Updated to the unified Moonlight Jade Chibi-Bear app icon with 256px Start-Star SLK export and 44px Top Ribbon."
+                 },
+    "shooting_beta":  {
+                          "version":  "1.1.8b_800",
+                          "title":  "Shooting Star Studio",
+                          "enc":  "shootingstarstudio_beta.enc",
+                          "exe":  "ShootingStarStudio.exe",
+                          "ready":  true,
+                          "notes":  "Shooting Star Studio v1.1.8b_800 (Beta):\n• Updated to the unified Moonlight Jade Chibi-Bear Shooting Star app icon.\n• Includes all v1.1.7b_7070 features (Gen Split, Options Tab, Stage Choreo-Brush, Spacebar Generator, Audition 2026 Pre-Flight Audit, 3-in-1 Difficulty Sync, Showtime Chains \u0026 Row Copy)."
+                      },
+    "acv":  {
+                "version":  "2.1.2",
+                "title":  "ACV Unpacker",
+                "enc":  "AcvUnpacker.enc",
+                "exe":  "AcvUnpacker.exe",
+                "ready":  true,
+                "notes":  "ACV Unpacker v2.1.2: Updated to the unified Moonlight Jade Chibi-Bear app icon with improved archive format support."
+            },
+    "tbm":  {
+                "version":  "1.0.1",
+                "title":  "TBM Forge",
+                "enc":  "TbmForge.enc",
+                "exe":  "TbmForge.exe",
+                "ready":  true,
+                "notes":  "TBM Forge v1.0.1: Updated to the unified Moonlight Jade Chibi-Bear Music-Note app icon with standalone TBM/ABM to OGG conversion."
+            }
 }
