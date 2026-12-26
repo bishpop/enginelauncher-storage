@@ -36,8 +36,8 @@
                         "notes":  "Au Converter v1.5.6: Updated to the unified Moonlight Jade Chibi-Bear app icon."
                     },
     "onetwo":  {
-                   "version":  "0.2.7.2",
-                   "notes":  "One-Two Party Engine v0.2.7.2: Updated to the unified Moonlight Jade Chibi-Bear app icon with cleaner shutdown handling."
+                   "version":  "0.3.0",
+                   "notes":  "One-Two Party Engine v0.3.0:\n• BeatUp v2.4 Liquid Glass Redesign: Redesigned Main Menu, Options (Ctrl+S), 4:3/16:9 Display \u0026 Visual Comfort, 17 BeatUp Themes with auto-wallpapers, Liquid Glass Editor Canvas (F2/F3), custom sprite score HUD, and Engine Launcher profile sync.\n• Real 3D Audition Avatars \u0026 1:1 Stage Switches: Full-size centered 3D NPC (Sanya / nvme) \u003c-\u003e Player camera switch with 30 embedded .glb outfits, native .rgm/.dds custom outfit support, 131 embedded hand \u0026 dance clips (danzas.json Levels 1-11), real Dance Break choreography with maskOfFail, and automatic beat-bar hiding when 3D NPCs are active.\n• Authentic Gameplay \u0026 Project Container: Added Hide Player Key HUD (In-Game reveal-on-press) option, real Audition Turn Change sound (toggleable in Audio settings), automatic Silencer BPM/Madi detection on OGG import, Break streak counter preserving Perfect chains, and self-contained .otp project files with exit save prompt \u0026 Windows file association.\n• Performance \u0026 Diagnostics Mode (F10): Switched to Direct3D 11 + 1ms Windows timer + async background-threaded 3D avatar rasterizer for locked 500/1000 FPS, plus full BeatUp-style Valorant Liquid Glass Diagnostics HUD (F10 / Shift+F10 CSV \u0026 TXT export / GPU Preference)."
                },
     "aupiano":  {
                     "version":  "1.0.6",
