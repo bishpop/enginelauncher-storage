@@ -24,12 +24,12 @@
                       "notes":  "BeatUp AutoChart v1.0.2: Updated to the unified Moonlight Jade Chibi-Bear app icon and improved SLK output stability."
                   },
     "ballroom":  {
-                     "version":  "2.0.1",
-                     "notes":  "Ballroom Converter v2.0.1: Updated to the unified Moonlight Jade Chibi-Bear app icon alongside the Glass Studio UI and tempo/offset DSP engine."
+                     "version":  "2.1.0",
+                     "notes":  "Ballroom Converter v2.1.0:\n• Unified Frosted Liquid Glass Redesign matching Engine Launcher (native Windows 11 Acrylic/Blur/Clear translucency, Moonlight Jade Dark \u0026 Light + 11 built-in presets, specular refraction, soap-bubble click ripples, gliding capsule tabs, and automatic Launcher theme sync).\n• Refined UI/UX \u0026 Smooth Scrolling: Upgraded inspector controls, modern filled range sliders, accessible toggle switches, frosted waveform stage, crisp vector titlebar icons, and clean single-axis scrolling across Studio, SLK Split-View, and Theme Studio."
                  },
     "silencer":  {
-                     "version":  "2.2.5",
-                     "notes":  "Silencer v2.2.5: Updated to the unified Moonlight Jade Chibi-Bear app icon."
+                     "version":  "3.0.0",
+                     "notes":  "Silencer v3.0.0:\n• Rebuilt from the ground up in Rust + Tauri 2 as a standalone single-file studio with the unified Frosted Liquid Glass design language matching Engine Launcher (native Acrylic/Blur/Clear translucency, Moonlight Jade Dark \u0026 Light themes, specular refraction, and full Theme Studio).\n• Streamlined All-in-One Studio \u0026 Clean Scrolling: Processing presets, Vorbis bitrates (64k-320k), EBU R128 Target LUFS slider, MADI/WAV toggles, glass transparency controls, and track metrics are all visible in one clean scrollable workspace.\n• Inline Precision Timing \u0026 Waveform Studio: 60 FPS vertical waveform \u0026 4/4 beat grid with clickable [M#] Start MADI lock, math-capable BPM editor, all 10 fractional beat jumps, seek/volume/zoom sliders, and live F3 metronome preview.\n• Focused purely on audio silencing, BPM/MADI prep, WAV/OGG conversion, Windows Explorer context menu actions, and native DSP self-test diagnostics."
                  },
     "auconverter":  {
                         "version":  "1.5.6",
@@ -40,8 +40,8 @@
                    "notes":  "One-Two Party Engine v0.3.0:\n• BeatUp v2.4 Liquid Glass Redesign: Redesigned Main Menu, Options (Ctrl+S), 4:3/16:9 Display \u0026 Visual Comfort, 17 BeatUp Themes with auto-wallpapers, Liquid Glass Editor Canvas (F2/F3), custom sprite score HUD, and Engine Launcher profile sync.\n• Real 3D Audition Avatars \u0026 1:1 Stage Switches: Full-size centered 3D NPC (Sanya / nvme) \u003c-\u003e Player camera switch with 30 embedded .glb outfits, native .rgm/.dds custom outfit support, 131 embedded hand \u0026 dance clips (danzas.json Levels 1-11), real Dance Break choreography with maskOfFail, and automatic beat-bar hiding when 3D NPCs are active.\n• Authentic Gameplay \u0026 Project Container: Added Hide Player Key HUD (In-Game reveal-on-press) option, real Audition Turn Change sound (toggleable in Audio settings), automatic Silencer BPM/Madi detection on OGG import, Break streak counter preserving Perfect chains, and self-contained .otp project files with exit save prompt \u0026 Windows file association.\n• Performance \u0026 Diagnostics Mode (F10): Switched to Direct3D 11 + 1ms Windows timer + async background-threaded 3D avatar rasterizer for locked 500/1000 FPS, plus full BeatUp-style Valorant Liquid Glass Diagnostics HUD (F10 / Shift+F10 CSV \u0026 TXT export / GPU Preference)."
                },
     "aupiano":  {
-                    "version":  "1.0.6",
-                    "notes":  "AuPiano Engine v1.0.6: Updated to the unified Moonlight Jade Chibi-Bear app icon with improved crash safety."
+                    "version":  "1.1.0",
+                    "notes":  "AuPiano Engine v1.1.0:\n• Unified Frosted Liquid Glass Redesign matching Engine Launcher (Moonlight Jade Dark \u0026 Light + 9 built-in Suite presets, Windows 11 native rounded corners, automatic Launcher theme sync, translucent frosted cards with specular top rims, and gliding 8K/4K \u0026 snap capsules).\n• Streamlined Side Panel \u0026 Scannable Sliders: Grouped Play/Pause transport, live measure/beat/time telemetry, Speed/Music/Clicks/Zoom sliders, and Assist/Metronome/Record pill switches together in clean scrollable frosted cards.\n• Theme-Adaptive Highway, Minimap \u0026 Modals: Harmonized left/right hand colors, frosted HUD capsules, redesigned Settings \u0026 Pattern Generator modals (fixed hold probability display), and consistent v1.1.0 build hardening."
                 },
     "guitar":  {
                    "version":  "0.1.5.2",
