@@ -1,84 +1,84 @@
 {
-    "launcher":  {
-                     "version":  "1.6.1.0",
-                     "notes":  "Engine Launcher v1.6.1.0:\n• Added Update All button in Suite Hub and Versions \u0026 Updates to batch-update only your authorized installed apps.\n• Refined access request notifications so the confirmation message appears only once and the request bar stays hidden unless you click Request Access.\n• Cleaned up status messages and release notes across the launcher.\n• Includes all v1.6.0.0 improvements (Liquid Glass redesign, Moonlight Jade Dark \u0026 Light themes, Compact List View, Filter Pills \u0026 Ctrl+K Search, Holiday \u0026 Season pill, and unified Chibi-Bear app icons)."
-                 },
-    "beatup":  {
-                   "version":  "2.3.0",
-                   "notes":  "BeatUp Engine v2.3.0 (Unified Live \u0026 Beta Release):\n- Unified Chart Statistics (View \u003e Chart Statistics / Ctrl+Shift+A): Fused Chart Statistics and Chart Analytics into one live-updating Studio panel with Difficulty rating, Total Notes (strictly excluding Finish Moves as indicators only), Avg/Peak NPS, 48-bucket NPS Density Timeline with Finish Move markers, Hand Balance (Left 7/4/1 vs Right 9/6/3), Playable Lane Distribution, and BeatUp pattern/integrity breakdown.\n- Global F-Key Hotkeys \u0026 25/75 Split Default: F1-F8, F10, and F11 now work reliably even while Options (detached or docked) or Diagnostics HUD is open/focused; Split View (F3) now starts at a clean 25/75 Chart/Game ratio by default while staying freely resizable.\n- Liquid Frosted-Glass Studio Polish: Upgraded Playback Speed slider \u0026 Beat Offset stepper capsule, Snap/AUTO/[v] soap-bubble pills, Play/Pause/Stop transport controls, scrubber, BPM/BEAT/MADI/COMBO/MAX telemetry bubbles, and fixed-width soap-bubble FPS badge (zero size jitter).\n- Play your chart Redesign \u0026 Theme Persistence: Full Background-Adaptive Liquid Frosted Ice-Glass redesign of Song Select, active user background \u0026 custom score HUD sprites in Play your chart gameplay, CRLF-safe custom theme loading from theme.ini, and fixed theme/background reset on exiting Play your chart.\n- Movable \u0026 Freely Resizable Diagnostics HUD (F10) \u0026 Sleek Studio Dropdowns: Drag/resize the Liquid Glass Telemetry HUD anywhere on screen, with permanently cached monospace shortcut pills and clean \u0027...\u0027 truncation."
-               },
-    "beatup_beta":  {
-                        "version":  "2.5.0",
-                        "title":  "BeatUp Engine",
-                        "enc":  "buenginebeta.enc",
-                        "exe":  "BeatUpEngine.exe",
-                        "ready":  true,
-                        "notes":  "BeatUp Engine v2.5.0 BETA:\n• 1:1 Audition 3D BeatUp Character (Options \u003e Character): Optional HD 3D Audition dancer (disabled by default for classic zero-overhead mode) with Male/Female models, built-in HD K-Pop Street preset \u0026 Audition presets, and Custom (.glb / .rgm) outfit loader with automatic slot deduplication \u0026 live docked/undocked preview.\n• Authentic BeatUp Choreography \u0026 Seek-Back Resync: 144 genuine Audition BeatUp bskill \u0026 Finish Move clips (1 dance move per Spacebar hit, gender-specific Miss animation on missed Spacebar, Win animations on song end, and instant choreography resync on 10s rewind or timeline seeks).\n• HD Rendering \u0026 Calibrated Stage Layout: 896x896 bilinear + silhouette-AA async 3D rasterizer, 2x supersampled Split View (F3), lifted PERFECT/Combo placement, compact head-tracking 48x48 UP orb beside the dancer, overhead Player Nameplate (Hidden Mode aware), and embedded seamless infinite-loop Dance Stage.gif.\n• Slimmer Hardened Build: Pruned unused assets (-12.6 MB), full MSVC LTCG/CFG/stripped-PDB hardening, and all v2.4.0 Liquid Glass Studio improvements."
-                    },
-    "autochart":  {
-                      "version":  "1.0.2",
-                      "title":  "BeatUp AutoChart",
-                      "enc":  "BeatUpAutoChart.enc",
-                      "exe":  "BeatUpAutoChart.exe",
-                      "ready":  true,
-                      "notes":  "BeatUp AutoChart v1.0.2: Updated to the unified Moonlight Jade Chibi-Bear app icon and improved SLK output stability."
-                  },
-    "ballroom":  {
-                     "version":  "2.1.0",
-                     "notes":  "Ballroom Converter v2.1.0:\n• Unified Frosted Liquid Glass Redesign matching Engine Launcher (native Windows 11 Acrylic/Blur/Clear translucency, Moonlight Jade Dark \u0026 Light + 11 built-in presets, specular refraction, soap-bubble click ripples, gliding capsule tabs, and automatic Launcher theme sync).\n• Refined UI/UX \u0026 Smooth Scrolling: Upgraded inspector controls, modern filled range sliders, accessible toggle switches, frosted waveform stage, crisp vector titlebar icons, and clean single-axis scrolling across Studio, SLK Split-View, and Theme Studio."
-                 },
-    "silencer":  {
-                     "version":  "3.0.0",
-                     "notes":  "Silencer v3.0.0:\n• Rebuilt from the ground up in Rust + Tauri 2 as a standalone single-file studio with the unified Frosted Liquid Glass design language matching Engine Launcher (native Acrylic/Blur/Clear translucency, Moonlight Jade Dark \u0026 Light themes, specular refraction, and full Theme Studio).\n• Streamlined All-in-One Studio \u0026 Clean Scrolling: Processing presets, Vorbis bitrates (64k-320k), EBU R128 Target LUFS slider, MADI/WAV toggles, glass transparency controls, and track metrics are all visible in one clean scrollable workspace.\n• Inline Precision Timing \u0026 Waveform Studio: 60 FPS vertical waveform \u0026 4/4 beat grid with clickable [M#] Start MADI lock, math-capable BPM editor, all 10 fractional beat jumps, seek/volume/zoom sliders, and live F3 metronome preview.\n• Focused purely on audio silencing, BPM/MADI prep, WAV/OGG conversion, Windows Explorer context menu actions, and native DSP self-test diagnostics."
-                 },
-    "auconverter":  {
-                        "version":  "1.5.6",
-                        "notes":  "Au Converter v1.5.6: Updated to the unified Moonlight Jade Chibi-Bear app icon."
-                    },
-    "onetwo":  {
-                   "version":  "0.3.0",
-                   "notes":  "One-Two Party Engine v0.3.0:\n• BeatUp v2.4 Liquid Glass Redesign: Redesigned Main Menu, Options (Ctrl+S), 4:3/16:9 Display \u0026 Visual Comfort, 17 BeatUp Themes with auto-wallpapers, Liquid Glass Editor Canvas (F2/F3), custom sprite score HUD, and Engine Launcher profile sync.\n• Real 3D Audition Avatars \u0026 1:1 Stage Switches: Full-size centered 3D NPC (Sanya / nvme) \u003c-\u003e Player camera switch with 30 embedded .glb outfits, native .rgm/.dds custom outfit support, 131 embedded hand \u0026 dance clips (danzas.json Levels 1-11), real Dance Break choreography with maskOfFail, and automatic beat-bar hiding when 3D NPCs are active.\n• Authentic Gameplay \u0026 Project Container: Added Hide Player Key HUD (In-Game reveal-on-press) option, real Audition Turn Change sound (toggleable in Audio settings), automatic Silencer BPM/Madi detection on OGG import, Break streak counter preserving Perfect chains, and self-contained .otp project files with exit save prompt \u0026 Windows file association.\n• Performance \u0026 Diagnostics Mode (F10): Switched to Direct3D 11 + 1ms Windows timer + async background-threaded 3D avatar rasterizer for locked 500/1000 FPS, plus full BeatUp-style Valorant Liquid Glass Diagnostics HUD (F10 / Shift+F10 CSV \u0026 TXT export / GPU Preference)."
-               },
-    "aupiano":  {
-                    "version":  "1.1.0",
-                    "notes":  "AuPiano Engine v1.1.0:\n• Unified Frosted Liquid Glass Redesign matching Engine Launcher (Moonlight Jade Dark \u0026 Light + 9 built-in Suite presets, Windows 11 native rounded corners, automatic Launcher theme sync, translucent frosted cards with specular top rims, and gliding 8K/4K \u0026 snap capsules).\n• Streamlined Side Panel \u0026 Scannable Sliders: Grouped Play/Pause transport, live measure/beat/time telemetry, Speed/Music/Clicks/Zoom sliders, and Assist/Metronome/Record pill switches together in clean scrollable frosted cards.\n• Theme-Adaptive Highway, Minimap \u0026 Modals: Harmonized left/right hand colors, frosted HUD capsules, redesigned Settings \u0026 Pattern Generator modals (fixed hold probability display), and consistent v1.1.0 build hardening."
-                },
-    "guitar":  {
-                   "version":  "0.1.5.2",
-                   "enc":  "GuitarEngine.enc",
-                   "exe":  "GuitarEngine.exe",
-                   "notes":  "Guitar Engine v0.1.5.2: Updated to the unified Moonlight Jade Chibi-Bear app icon with cleaner shutdown handling."
-               },
-    "shooting":  {
-                     "version":  "0.6.6.1",
-                     "title":  "Shooting Star Studio",
-                     "enc":  "shootingstarstudio.enc",
-                     "exe":  "ShootingStarStudio.exe",
-                     "ready":  true,
-                     "notes":  "Shooting Star Studio v0.6.6.1: Updated to the unified Moonlight Jade Chibi-Bear app icon with 256px Start-Star SLK export and 44px Top Ribbon."
-                 },
-    "shooting_beta":  {
-                          "version":  "1.1.8b_800",
-                          "title":  "Shooting Star Studio",
-                          "enc":  "shootingstarstudio_beta.enc",
-                          "exe":  "ShootingStarStudio.exe",
-                          "ready":  true,
-                          "notes":  "Shooting Star Studio v1.1.8b_800 (Beta):\n• Updated to the unified Moonlight Jade Chibi-Bear Shooting Star app icon.\n• Includes all v1.1.7b_7070 features (Gen Split, Options Tab, Stage Choreo-Brush, Spacebar Generator, Audition 2026 Pre-Flight Audit, 3-in-1 Difficulty Sync, Showtime Chains \u0026 Row Copy)."
-                      },
-    "acv":  {
-                "version":  "2.1.2",
-                "title":  "ACV Unpacker",
-                "enc":  "AcvUnpacker.enc",
-                "exe":  "AcvUnpacker.exe",
-                "ready":  true,
-                "notes":  "ACV Unpacker v2.1.2: Updated to the unified Moonlight Jade Chibi-Bear app icon with improved archive format support."
-            },
-    "tbm":  {
-                "version":  "1.0.1",
-                "title":  "TBM Forge",
-                "enc":  "TbmForge.enc",
-                "exe":  "TbmForge.exe",
-                "ready":  true,
-                "notes":  "TBM Forge v1.0.1: Updated to the unified Moonlight Jade Chibi-Bear Music-Note app icon with standalone TBM/ABM to OGG conversion."
-            }
+  "launcher": {
+    "version": "1.6.1.0",
+    "notes": "Engine Launcher v1.6.1.0:\n• Added Update All button in Suite Hub and Versions & Updates to batch-update only your authorized installed apps.\n• Refined access request notifications so the confirmation message appears only once and the request bar stays hidden unless you click Request Access.\n• Cleaned up status messages and release notes across the launcher.\n• Includes all v1.6.0.0 improvements (Liquid Glass redesign, Moonlight Jade Dark & Light themes, Compact List View, Filter Pills & Ctrl+K Search, Holiday & Season pill, and unified Chibi-Bear app icons)."
+  },
+  "beatup": {
+    "version": "2.3.0",
+    "notes": "BeatUp Engine v2.3.0 (Unified Live & Beta Release):\n- Unified Chart Statistics (View > Chart Statistics / Ctrl+Shift+A): Fused Chart Statistics and Chart Analytics into one live-updating Studio panel with Difficulty rating, Total Notes (strictly excluding Finish Moves as indicators only), Avg/Peak NPS, 48-bucket NPS Density Timeline with Finish Move markers, Hand Balance (Left 7/4/1 vs Right 9/6/3), Playable Lane Distribution, and BeatUp pattern/integrity breakdown.\n- Global F-Key Hotkeys & 25/75 Split Default: F1-F8, F10, and F11 now work reliably even while Options (detached or docked) or Diagnostics HUD is open/focused; Split View (F3) now starts at a clean 25/75 Chart/Game ratio by default while staying freely resizable.\n- Liquid Frosted-Glass Studio Polish: Upgraded Playback Speed slider & Beat Offset stepper capsule, Snap/AUTO/[v] soap-bubble pills, Play/Pause/Stop transport controls, scrubber, BPM/BEAT/MADI/COMBO/MAX telemetry bubbles, and fixed-width soap-bubble FPS badge (zero size jitter).\n- Play your chart Redesign & Theme Persistence: Full Background-Adaptive Liquid Frosted Ice-Glass redesign of Song Select, active user background & custom score HUD sprites in Play your chart gameplay, CRLF-safe custom theme loading from theme.ini, and fixed theme/background reset on exiting Play your chart.\n- Movable & Freely Resizable Diagnostics HUD (F10) & Sleek Studio Dropdowns: Drag/resize the Liquid Glass Telemetry HUD anywhere on screen, with permanently cached monospace shortcut pills and clean '...' truncation."
+  },
+  "beatup_beta": {
+    "version": "2.5.0",
+    "title": "BeatUp Engine",
+    "enc": "buenginebeta.enc",
+    "exe": "BeatUpEngine.exe",
+    "ready": true,
+    "notes": "BeatUp Engine v2.5.0 BETA:\n• 1:1 Audition 3D BeatUp Character (Options > Character): Optional HD 3D Audition dancer (disabled by default for classic zero-overhead mode) with Male/Female models, built-in HD K-Pop Street preset & Audition presets, and Custom (.glb / .rgm) outfit loader with automatic slot deduplication & live docked/undocked preview.\n• Authentic BeatUp Choreography & Seek-Back Resync: 144 genuine Audition BeatUp bskill & Finish Move clips (1 dance move per Spacebar hit, gender-specific Miss animation on missed Spacebar, Win animations on song end, and instant choreography resync on 10s rewind or timeline seeks).\n• HD Rendering & Calibrated Stage Layout: 896x896 bilinear + silhouette-AA async 3D rasterizer, 2x supersampled Split View (F3), lifted PERFECT/Combo placement, compact head-tracking 48x48 UP orb beside the dancer, overhead Player Nameplate (Hidden Mode aware), and embedded seamless infinite-loop Dance Stage.gif.\n• Slimmer Hardened Build: Pruned unused assets (-12.6 MB), full MSVC LTCG/CFG/stripped-PDB hardening, and all v2.4.0 Liquid Glass Studio improvements."
+  },
+  "autochart": {
+    "version": "1.0.2",
+    "title": "BeatUp AutoChart",
+    "enc": "BeatUpAutoChart.enc",
+    "exe": "BeatUpAutoChart.exe",
+    "ready": true,
+    "notes": "BeatUp AutoChart v1.0.2: Updated to the unified Moonlight Jade Chibi-Bear app icon and improved SLK output stability."
+  },
+  "ballroom": {
+    "version": "2.1.0",
+    "notes": "Ballroom Converter v2.1.0:\n• Unified Frosted Liquid Glass Redesign matching Engine Launcher (native Windows 11 Acrylic/Blur/Clear translucency, Moonlight Jade Dark & Light + 11 built-in presets, specular refraction, soap-bubble click ripples, gliding capsule tabs, and automatic Launcher theme sync).\n• Refined UI/UX & Smooth Scrolling: Upgraded inspector controls, modern filled range sliders, accessible toggle switches, frosted waveform stage, crisp vector titlebar icons, and clean single-axis scrolling across Studio, SLK Split-View, and Theme Studio."
+  },
+  "silencer": {
+    "version": "3.0.0",
+    "notes": "Silencer v3.0.0:\n• Rebuilt from the ground up in Rust + Tauri 2 as a standalone single-file studio with the unified Frosted Liquid Glass design language matching Engine Launcher (native Acrylic/Blur/Clear translucency, Moonlight Jade Dark & Light themes, specular refraction, and full Theme Studio).\n• Streamlined All-in-One Studio & Clean Scrolling: Processing presets, Vorbis bitrates (64k-320k), EBU R128 Target LUFS slider, MADI/WAV toggles, glass transparency controls, and track metrics are all visible in one clean scrollable workspace.\n• Inline Precision Timing & Waveform Studio: 60 FPS vertical waveform & 4/4 beat grid with clickable [M#] Start MADI lock, math-capable BPM editor, all 10 fractional beat jumps, seek/volume/zoom sliders, and live F3 metronome preview.\n• Focused purely on audio silencing, BPM/MADI prep, WAV/OGG conversion, Windows Explorer context menu actions, and native DSP self-test diagnostics."
+  },
+  "auconverter": {
+    "version": "1.5.6",
+    "notes": "Au Converter v1.5.6: Updated to the unified Moonlight Jade Chibi-Bear app icon."
+  },
+  "onetwo": {
+    "version": "0.3.0",
+    "notes": "One-Two Party Engine v0.3.0:\n• BeatUp v2.4 Liquid Glass Redesign: Redesigned Main Menu, Options (Ctrl+S), 4:3/16:9 Display & Visual Comfort, 17 BeatUp Themes with auto-wallpapers, Liquid Glass Editor Canvas (F2/F3), custom sprite score HUD, and Engine Launcher profile sync.\n• Real 3D Audition Avatars & 1:1 Stage Switches: Full-size centered 3D NPC (Sanya / nvme) <-> Player camera switch with 30 embedded .glb outfits, native .rgm/.dds custom outfit support, 131 embedded hand & dance clips (danzas.json Levels 1-11), real Dance Break choreography with maskOfFail, and automatic beat-bar hiding when 3D NPCs are active.\n• Authentic Gameplay & Project Container: Added Hide Player Key HUD (In-Game reveal-on-press) option, real Audition Turn Change sound (toggleable in Audio settings), automatic Silencer BPM/Madi detection on OGG import, Break streak counter preserving Perfect chains, and self-contained .otp project files with exit save prompt & Windows file association.\n• Performance & Diagnostics Mode (F10): Switched to Direct3D 11 + 1ms Windows timer + async background-threaded 3D avatar rasterizer for locked 500/1000 FPS, plus full BeatUp-style Valorant Liquid Glass Diagnostics HUD (F10 / Shift+F10 CSV & TXT export / GPU Preference)."
+  },
+  "aupiano": {
+    "version": "1.1.0",
+    "notes": "AuPiano Engine v1.1.0:\n• Unified Frosted Liquid Glass Redesign matching Engine Launcher (Moonlight Jade Dark & Light + 9 built-in Suite presets, Windows 11 native rounded corners, automatic Launcher theme sync, translucent frosted cards with specular top rims, and gliding 8K/4K & snap capsules).\n• Streamlined Side Panel & Scannable Sliders: Grouped Play/Pause transport, live measure/beat/time telemetry, Speed/Music/Clicks/Zoom sliders, and Assist/Metronome/Record pill switches together in clean scrollable frosted cards.\n• Theme-Adaptive Highway, Minimap & Modals: Harmonized left/right hand colors, frosted HUD capsules, redesigned Settings & Pattern Generator modals (fixed hold probability display), and consistent v1.1.0 build hardening."
+  },
+  "guitar": {
+    "version": "0.1.5.2",
+    "enc": "GuitarEngine.enc",
+    "exe": "GuitarEngine.exe",
+    "notes": "Guitar Engine v0.1.5.2: Updated to the unified Moonlight Jade Chibi-Bear app icon with cleaner shutdown handling."
+  },
+  "shooting": {
+    "version": "0.6.6.1",
+    "title": "Shooting Star Studio",
+    "enc": "shootingstarstudio.enc",
+    "exe": "ShootingStarStudio.exe",
+    "ready": true,
+    "notes": "Shooting Star Studio v0.6.6.1: Updated to the unified Moonlight Jade Chibi-Bear app icon with 256px Start-Star SLK export and 44px Top Ribbon."
+  },
+  "shooting_beta": {
+    "version": "1.1.8b_800",
+    "title": "Shooting Star Studio",
+    "enc": "shootingstarstudio_beta.enc",
+    "exe": "ShootingStarStudio.exe",
+    "ready": true,
+    "notes": "Shooting Star Studio v1.1.8b_800 (Beta):\n• Updated to the unified Moonlight Jade Chibi-Bear Shooting Star app icon.\n• Includes all v1.1.7b_7070 features (Gen Split, Options Tab, Stage Choreo-Brush, Spacebar Generator, Audition 2026 Pre-Flight Audit, 3-in-1 Difficulty Sync, Showtime Chains & Row Copy)."
+  },
+  "acv": {
+    "version": "2.2.0",
+    "title": "ACV Unpacker",
+    "enc": "AcvUnpacker.enc",
+    "exe": "AcvUnpacker.exe",
+    "ready": true,
+    "notes": "ACV Unpacker v2.2.0: Added AuditionGalaxy AGX.PACK.V1 (.agxroot / .agxidx / .agxpak) AES-256-CTR + Zstd archive decryption, multi-pass virtual path resolution, and automatic magic-byte preview/extraction."
+  },
+  "tbm": {
+    "version": "1.1.0",
+    "title": "TBM Forge",
+    "enc": "TbmForge.enc",
+    "exe": "TbmForge.exe",
+    "ready": true,
+    "notes": "TBM Forge v1.1.0: Full Liquid Glass Engine Launcher UI redesign (Moonlight Jade themes, specular refraction, gliding glass capsules) + generalized 4225-byte Vorbis setup splicer for AuditionGalaxy TBM v2.1 tracks."
+  }
 }
