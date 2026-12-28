@@ -58,12 +58,12 @@
                      "notes":  "Shooting Star Studio v0.6.6.1: Updated to the unified Moonlight Jade Chibi-Bear app icon with 256px Start-Star SLK export and 44px Top Ribbon."
                  },
     "shooting_beta":  {
-                          "version":  "1.1.8b_800",
+                          "version":  "1.1.9b_900",
                           "title":  "Shooting Star Studio",
                           "enc":  "shootingstarstudio_beta.enc",
                           "exe":  "ShootingStarStudio.exe",
                           "ready":  true,
-                          "notes":  "Shooting Star Studio v1.1.8b_800 (Beta):\n• Updated to the unified Moonlight Jade Chibi-Bear Shooting Star app icon.\n• Includes all v1.1.7b_7070 features (Gen Split, Options Tab, Stage Choreo-Brush, Spacebar Generator, Audition 2026 Pre-Flight Audit, 3-in-1 Difficulty Sync, Showtime Chains \u0026 Row Copy)."
+                          "notes":  "Shooting Star Studio v1.1.9b_900 (Beta):\n• Fixed Windows Defender false-positive detection with Control Flow Guard (CFG), clean publisher metadata, and optimized build hardening.\n• Compressed embedded sound effects to Ogg Vorbis (.ogg), reducing binary size by ~2.3 MB while keeping crisp playback.\n• Includes all v1.1.8b_800 / v1.1.7b_7070 features (Moonlight Jade icon, Gen Split, Options Tab, Stage Choreo-Brush, Spacebar Generator, Pre-Flight Audit, 3-in-1 Difficulty Sync, Showtime Chains \u0026 Row Copy)."
                       },
     "acv":  {
                 "version":  "2.2.0",
