@@ -1,7 +1,7 @@
 {
     "launcher":  {
-                     "version":  "1.6.1.0",
-                     "notes":  "Engine Launcher v1.6.1.0:\n• Added Update All button in Suite Hub and Versions \u0026 Updates to batch-update only your authorized installed apps.\n• Refined access request notifications so the confirmation message appears only once and the request bar stays hidden unless you click Request Access.\n• Cleaned up status messages and release notes across the launcher.\n• Includes all v1.6.0.0 improvements (Liquid Glass redesign, Moonlight Jade Dark \u0026 Light themes, Compact List View, Filter Pills \u0026 Ctrl+K Search, Holiday \u0026 Season pill, and unified Chibi-Bear app icons)."
+                     "version":  "1.6.2.0",
+                     "notes":  "Engine Launcher v1.6.2.0:\n• Session Expiry Handling: When a 30-day session expires or is revoked on /api/vault-key (HTTP 401), the launcher now clears the stale token, displays a clear \"Session expired — please sign in again.\" notice, and automatically opens the Sign-In screen with your username prefilled instead of showing raw \"Unauthorized.\" under every tool card.\n• Update All Safeguard: Immediately halts batch updates and routes cleanly to Sign-In if session re-authentication is required.\n• Includes all v1.6.1.0 \u0026 v1.6.0.0 features (Update All for authorized apps, Liquid Glass redesign, Moonlight Jade Dark \u0026 Light themes, Compact List View, Filter Pills \u0026 Ctrl+K Search, Holiday \u0026 Season pill, and unified Chibi-Bear app icons)."
                  },
     "beatup":  {
                    "version":  "2.3.0",
