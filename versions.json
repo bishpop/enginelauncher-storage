@@ -1,7 +1,7 @@
 {
     "launcher":  {
-                     "version":  "1.6.3.0",
-                     "notes":  "Engine Launcher v1.6.3.0:\n• Invite-Only Visibility for ACV Unpacker \u0026 TBM Forge: Both tools now stay completely hidden from Suite Hub, Versions \u0026 Updates, filter counters, and self-service access requests unless manually granted by an administrator via the Auth Portal (appearing automatically on live status sync without restart).\n• Includes all v1.6.2.0, v1.6.1.0 \u0026 v1.6.0.0 improvements (automatic Sign-In redirect with clear \"Session expired — please sign in again.\" notice on 401, Update All for authorized apps, Liquid Glass redesign, Moonlight Jade Dark \u0026 Light themes, Compact List View, Filter Pills \u0026 Ctrl+K Search, Holiday \u0026 Season pill, and unified Chibi-Bear app icons)."
+                     "version":  "1.7.0.0",
+                     "notes":  "Engine Launcher v1.7.0.0:\n• Per-Program Stable / Beta Switch: Replaced the global Beta toggle with an individual Stable | Beta capsule directly on each eligible program card, compact list row, and Versions \u0026 Updates entry — shown automatically only when a program actually has a distinct Beta build (e.g. Shooting Star Studio \u0026 AuPiano Engine) and hidden when Stable and Beta are unified.\n• Automatic Settings Migration: Existing users with the previous global Beta channel enabled are seamlessly migrated to per-tool Beta preferences.\n• Includes all v1.6.3.0 \u0026 v1.6.2.0 improvements (invite-only visibility for ACV Unpacker \u0026 TBM Forge, automatic Sign-In redirect with clear \"Session expired — please sign in again.\" handling on 401, Update All for authorized apps, and Liquid Glass UI)."
                  },
     "beatup":  {
                    "version":  "2.5.3",
