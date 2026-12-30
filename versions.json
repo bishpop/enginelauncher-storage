@@ -1,7 +1,7 @@
 {
     "launcher":  {
-                     "version":  "1.7.0.0",
-                     "notes":  "Engine Launcher v1.7.0.0:\n• Per-Program Stable / Beta Switch: Replaced the global Beta toggle with an individual Stable | Beta capsule directly on each eligible program card, compact list row, and Versions \u0026 Updates entry — shown automatically only when a program actually has a distinct Beta build (e.g. Shooting Star Studio \u0026 AuPiano Engine) and hidden when Stable and Beta are unified.\n• Automatic Settings Migration: Existing users with the previous global Beta channel enabled are seamlessly migrated to per-tool Beta preferences.\n• Includes all v1.6.3.0 \u0026 v1.6.2.0 improvements (invite-only visibility for ACV Unpacker \u0026 TBM Forge, automatic Sign-In redirect with clear \"Session expired — please sign in again.\" handling on 401, Update All for authorized apps, and Liquid Glass UI)."
+                     "version":  "1.8.0.0",
+                     "notes":  "Engine Launcher v1.8.0.0:\n• Free-Account Access for Silencer \u0026 AuConverter: Every registered BeatUp Suite account now automatically gets instant access to Silencer and AuConverter (marked with a Free badge in Suite Hub and excluded from one-time Access Requests), while BeatUp Engine, BeatUp AutoChart, and all other Studio tools remain HWID-restricted and require administrator approval.\n• Clean Approval Notifications: Free-tier tools no longer trigger spurious admin-approval celebration popups on existing accounts.\n• Includes all v1.7.0.0 improvements (per-program Stable | Beta switches, automatic settings migration, invite-only visibility for ACV Unpacker \u0026 TBM Forge, session-expired handling, Update All, and Liquid Glass UI)."
                  },
     "beatup":  {
                    "version":  "2.5.3",
