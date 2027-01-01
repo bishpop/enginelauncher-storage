@@ -74,12 +74,12 @@
                           "notes":  "Shooting Star Studio v1.1.9b_900 (Beta):\n• Fixed Windows Defender false-positive detection with Control Flow Guard (CFG), clean publisher metadata, and optimized build hardening.\n• Compressed embedded sound effects to Ogg Vorbis (.ogg), reducing binary size by ~2.3 MB while keeping crisp playback.\n• Includes all v1.1.8b_800 / v1.1.7b_7070 features (Moonlight Jade icon, Gen Split, Options Tab, Stage Choreo-Brush, Spacebar Generator, Pre-Flight Audit, 3-in-1 Difficulty Sync, Showtime Chains \u0026 Row Copy)."
                       },
     "acv":  {
-                "version":  "2.2.2",
+                "version":  "2.3.0",
                 "title":  "ACV Unpacker",
                 "enc":  "AcvUnpacker.enc",
                 "exe":  "AcvUnpacker.exe",
                 "ready":  true,
-                "notes":  "ACV Unpacker v2.2.2:\n• Expanded AuditionGalaxy AGX.PACK.V1 virtual path resolution to 4,222 named files (94.6% of the entire script pack in 0.26s).\n• Added 100% Guitar Mode CSV chart resolution (script\\guitarnote\\*_gt_1..4.csv, 663 files), DDR / StepMania charts (script\\ddr\\*.sm, script\\ddr.csv, script\\music.csv, script\\beatupmission.slk), and a fast parallel numeric song-ID sweep (k0000–k5999, am0000–am2999, a0000–a1500, kg/ag/b/s/v/eu) to recover orphaned BeatUp, One-Two, and RhythmHolic .slk charts.\n• Includes all v2.2.1 / v2.2.0 AGX.PACK.V1 AES-256-CTR + Zstd decryption and automatic magic-byte preview/extraction."
+                "notes":  "ACV Unpacker v2.3.0:\n- Added standalone ACV Deep Crawler window (Ctrl+Shift+F) that searches across all ACV archives and subfolders without VFS deduplication.\n- Multi-encoding content \u0026 path search covering UTF-8, UTF-16LE/BE, CP949 (Korean), Shift-JIS (Japanese), GB18030/Big5 (Chinese), Windows-874 (Thai), Mojibake recovery, raw hex, and regex.\n- Built-in CLI and action buttons to browse folders, run dir/search/show/unpack/unpack-acv commands, or load any hit\u0027s ACV straight into the main explorer window.\n- 1:1 ACV folder browsing with subfolder rows inside the file list, clickable breadcrumbs, parent navigation, and a redesigned hairline workbench UI keeping full Win32 Blur/Acrylic and theme controls."
             },
     "tbm":  {
                 "version":  "1.1.0",
